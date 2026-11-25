@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de cuota de préstamo 2026 — Tus Cuentas</title>
-  <meta name="description" content="Calculá la cuota mensual de un préstamo con sistema francés: monto, tasa y plazo. Mirá también el total de intereses. Gratis.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Calculadora de cuota de préstamo: Sistema Francés — Tus Cuentas</title>
+  <meta name="description" content="Simulá la cuota fija mensual de tu préstamo o crédito en Argentina con el sistema francés: capital amortizado, intereses totales y costo financiero. 100% privado.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/calculadoras/prestamo/">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -14,106 +14,278 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"¿Cómo se calcula la cuota de un préstamo?","acceptedAnswer":{"@type":"Answer","text":"Con el sistema francés, la cuota es fija y se calcula como monto × tasa mensual ÷ (1 − (1 + tasa mensual) elevado a −meses)."}},
-      {"@type":"Question","name":"¿Qué es el sistema francés?","acceptedAnswer":{"@type":"Answer","text":"Es un sistema de amortización en el que la cuota es constante: al principio se paga más interés y al final más capital."}},
-      {"@type":"Question","name":"¿Incluye gastos e impuestos?","acceptedAnswer":{"@type":"Answer","text":"No. La calculadora estima capital e intereses; seguros, comisiones e impuestos pueden aumentar la cuota final."}}
+      {
+        "@type": "Question",
+        "name": "¿Cómo funciona el sistema de amortización francés en préstamos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En el sistema francés, las cuotas mensuales son constantes e iguales a lo largo de todo el crédito. En las primeras cuotas se abona una mayor proporción de intereses y poco capital, mientras que hacia el final del plazo la mayor parte de la cuota amortiza capital puro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué es el Costo Financiero Total (CFT)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El Costo Financiero Total (CFT) es la variable fundamental para comparar préstamos en Argentina, ya que incluye no solo la tasa de interés pura (TNA), sino también comisiones bancarias, seguros de vida sobre saldo deudor, gastos administrativos e impuestos (IVA sobre intereses)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede cancelar un préstamo anticipadamente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Las normas de protección al usuario financiero del BCRA establecen que los tomadores de créditos pueden precancelar total o parcialmente su deuda. Si transcurrió al menos una cuarta parte del plazo o 180 días, los bancos no pueden cobrar comisiones por cancelación total anticipada en créditos personales."
+        }
+      }
     ]
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tus Cuentas</span></a>
+      <a class="brand" href="../../index.html">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
+      </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="../../index.html">Inicio</a>
-        <a href="../../index.html#calculadoras">Calculadoras</a>
+        <a href="../../index.html#calculadoras" aria-current="page">Calculadoras</a>
         <a href="../../guias/index.html">Guías</a>
         <a href="../../sobre.html">Sobre nosotros</a>
+        <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../index.html">Inicio</a> › <span>Préstamo</span></nav>
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="../../index.html">Inicio</a> › <a href="../../index.html#calculadoras">Calculadoras</a> › <span>Cuota de préstamo</span>
+      </nav>
     </div>
 
+    <!-- Calculadora -->
     <section class="section">
       <div class="container">
-        <h1>Calculadora de cuota de préstamo</h1>
-        <p class="lead">Estimá la cuota mensual con sistema francés y cuánto vas a pagar de intereses en total.</p>
+        <h1>Calculadora de cuota de préstamo (Sistema Francés)</h1>
+        <p class="lead">Simulá la cuota mensual fija de créditos personales o bancarios en pesos y conocé el total de intereses a pagar.</p>
 
         <form class="calc" id="form-prestamo" novalidate>
           <div class="calc-grid">
             <div class="field">
-              <label for="monto">Monto del préstamo (ARS)</label>
+              <label for="monto">Monto solicitado del préstamo (ARS)</label>
               <input id="monto" type="text" inputmode="decimal" data-money min="0" placeholder="Ej.: 2.000.000" autocomplete="off">
+              <span class="hint">Capital neto a financiar.</span>
             </div>
 
             <div class="field">
-              <label for="tasa">Tasa mensual (%)</label>
-              <input id="tasa" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ej.: 5" autocomplete="off">
-              <span class="hint">Tasa que cobra la entidad por mes.</span>
+              <label for="tasa">Tasa de interés mensual (TEM %)</label>
+              <input id="tasa" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ej.: 4.5" autocomplete="off">
+              <span class="hint">Tasa Efectiva Mensual que aplica el banco o entidad.</span>
             </div>
 
             <div class="field">
-              <label for="meses">Plazo (meses)</label>
+              <label for="meses">Plazo de amortización (meses)</label>
               <input id="meses" type="number" inputmode="numeric" min="1" max="360" step="1" value="12">
+              <span class="hint">Cantidad de cuotas mensuales pactadas.</span>
             </div>
           </div>
 
           <div class="result-actions">
-            <button class="btn" type="submit">Calcular cuota</button>
+            <button class="btn" type="submit">Calcular cuota fija</button>
             <button class="btn btn-secondary btn-small hidden" type="button" id="copiar">Copiar resultado</button>
           </div>
 
           <p class="error hidden" id="error" role="alert"></p>
 
           <div class="result hidden" id="resultado" aria-live="polite">
-            <p class="label">Cuota mensual estimada</p>
+            <p class="label">Cuota mensual fija estimada (Capital + Interés)</p>
             <p class="amount" id="resultado-monto">$0</p>
             <div class="breakdown" id="desglose"></div>
+            <p class="hint" style="margin-top:14px;">Simulación teórica pura. Los bancos agregan IVA sobre intereses, seguros y cargos administrativos en el CFT.</p>
           </div>
         </form>
       </div>
     </section>
 
+    <!-- Contexto Editorial Completo -->
     <section class="section">
       <div class="container prose">
-        <h2>Cómo se calcula</h2>
-        <p>Con el <strong>sistema francés</strong>, la cuota es fija y se obtiene con:</p>
-        <p><strong>Cuota = monto × i ÷ (1 − (1 + i)<sup>−n</sup>)</strong>, donde <em>i</em> es la tasa mensual en decimal y <em>n</em> la cantidad de meses.</p>
-        <p>El total pagado es la cuota multiplicada por los meses; la diferencia con el monto es el interés total.</p>
-        <p class="note">No incluye seguros, comisiones, IVA sobre intereses ni otros gastos. La cuota real puede ser mayor.</p>
+        <h2>¿Cómo funciona el Sistema de Amortización Francés?</h2>
+        <p>El <strong>sistema francés</strong> es el método más extendido en la banca argentina para préstamos personales, prendarios e hipotecarios. Su característica principal es que la <strong>cuota mensual es constante (fija)</strong> a lo largo de todo el período pactado, lo que brinda certidumbre presupuestaria al tomador del crédito.</p>
+
+        <h3>La fórmula matemática de la cuota</h3>
+        <p>Para determinar el valor de la cuota mensual fija ($C$), se aplica la fórmula financiera de valor actual de una renta constante:</p>
+        <p style="background:#f1f5f9; padding:12px 18px; border-radius:10px; font-weight:700; color:#0f172a;">
+          Cuota = [Monto × i] ÷ [1 − (1 + i)<sup>−n</sup>]
+        </p>
+        <p>Donde $i$ es la tasa de interés mensual (expresada en decimales) y $n$ es la cantidad de cuotas mensuales pactadas.</p>
+
+        <h3>Composición interna de las cuotas: Interés decreciente y Capital creciente</h3>
+        <p>Aunque el monto final de la cuota no cambia mes a mes, su composición interna varía sustancialmente con el paso del tiempo:</p>
+        <ul>
+          <li><strong>Primeras cuotas:</strong> Como la deuda de capital pendiente es muy alta, la mayor parte de la cuota se destina a pagar <strong>intereses</strong>, y solo una fracción pequeña amortiza capital.</li>
+          <li><strong>Últimas cuotas:</strong> A medida que el saldo adeudado disminuye, los intereses bajan considerablemente y la casi totalidad de la cuota se destina a amortizar <strong>capital puro</strong>.</li>
+        </ul>
+
+        <h2>Tabla de ejemplos comparativos (Préstamo de $ 1.000.000)</h2>
+        <p>A continuación se detallan simulaciones para un crédito de $ 1.000.000 a diferentes plazos con una tasa mensual de referencia del 4%:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Plazo pactado</th>
+              <th>Cuota fija mensual</th>
+              <th>Total abonado al final</th>
+              <th>Intereses totales</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>6 meses</td>
+              <td>$ 190.761,90</td>
+              <td>$ 1.144.571,40</td>
+              <td>$ 144.571,40</td>
+            </tr>
+            <tr>
+              <td>12 meses</td>
+              <td>$ 106.552,17</td>
+              <td>$ 1.278.626,04</td>
+              <td>$ 278.626,04</td>
+            </tr>
+            <tr>
+              <td>18 meses</td>
+              <td>$ 78.993,48</td>
+              <td>$ 1.421.882,64</td>
+              <td>$ 421.882,64</td>
+            </tr>
+            <tr>
+              <td>24 meses</td>
+              <td>$ 65.586,83</td>
+              <td>$ 1.574.083,92</td>
+              <td>$ 574.083,92</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Consejos clave antes de firmar un préstamo</h2>
+        <ol>
+          <li><strong>No mires solo la cuota; mirá el CFT:</strong> El Costo Financiero Total (CFT con IVA) incluye gastos de otorgamiento, seguro de vida obligatorio y comisiones de mantenimiento que incrementan el costo real.</li>
+          <li><strong>Regla de prudencia salarial:</strong> Los especialistas en finanzas personales sugieren que la cuota de endeudamiento no supere entre el <strong>25% y el 30%</strong> de los ingresos netos familiares del hogar.</li>
+        </ol>
       </div>
     </section>
 
-    <section class="section">
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
       <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details><summary>¿Qué es el sistema francés?</summary><div class="faq-body">Es el sistema de cuota fija: pagás lo mismo todos los meses, con más interés al principio y más capital al final.</div></details>
-          <details><summary>¿La tasa es mensual o anual?</summary><div class="faq-body">En esta calculadora la tasa se ingresa como porcentaje mensual, que es como suelen informarla muchas entidades.</div></details>
-          <details><summary>¿Incluye gastos?</summary><div class="faq-body">No. Seguros, comisiones e impuestos pueden aumentar la cuota final.</div></details>
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes sobre préstamos</h2>
+          <p class="section-lead">Pautas sobre cancelación anticipada, moras y refinanciación.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Conviene cancelar un préstamo con sistema francés antes de tiempo?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Conviene principalmente durante la <strong>primera mitad del crédito</strong>, que es cuando aún resta pagar la mayor proporción de intereses futuros. En las últimas cuotas, casi todo el interés ya fue abonado y la cuota es casi puro capital, por lo que el ahorro financiero de precancelar es menor.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Qué ocurre si me atraso en el pago de una cuota?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Al vencer la fecha de pago sin cancelar la cuota, la entidad financiera comenzará a devengar intereses compensatorios punitorios diarios fijados en el contrato. Tras 30 o 60 días de atraso, la entidad tiene la obligación legal de reportar la situación de mora a la Central de Deudores del BCRA.
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
+    <!-- Marco Normativo -->
     <section class="section">
       <div class="container prose">
-        <h2>Fuentes</h2>
-        <ul><li>Banco Central de la República Argentina — régimen de transparencia y tasas.</li></ul>
-        <p class="hint">Última actualización: noviembre de 2026.</p>
+        <h2>Marco regulatorio oficial</h2>
+        <ul>
+          <li><strong>Banco Central de la República Argentina (BCRA)</strong>: Texto ordenado de las normas sobre "Protección de los Usuarios de Servicios Financieros".</li>
+          <li><strong>Ley N.º 24.240</strong> de Defensa del Consumidor (Artículos 36 y concordantes sobre operaciones financieras y de crédito).</li>
+        </ul>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Tus Cuentas</strong><br><span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span></div>
-      <nav class="footer-links" aria-label="Enlaces legales"><a href="../../guias/index.html">Guías</a><a href="../../sobre.html">Sobre nosotros</a><a href="../../contacto.html">Contacto</a><a href="../../privacidad.html">Privacidad</a></nav>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="../aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="../sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="../indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="../vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="../plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="../dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="../../guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="../../guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="../../guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="../../guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="../../guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="../../guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="../../sobre.html">Sobre el proyecto</a></li>
+            <li><a href="../../contacto.html">Contacto y soporte</a></li>
+            <li><a href="../../privacidad.html">Política de privacidad</a></li>
+            <li><a href="../../terminos.html">Términos y condiciones</a></li>
+            <li><a href="../../descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Simulaciones matemáticas orientativas. No constituye oferta de crédito ni intermediación financiera.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 

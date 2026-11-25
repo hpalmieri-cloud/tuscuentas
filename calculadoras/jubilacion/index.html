@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de jubilación 2026 — Tus Cuentas</title>
-  <meta name="description" content="Calculá a qué edad te jubilás, cuánto falta y cuántos años de aportes te restan según el régimen general de Argentina. Gratis y sin registro.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Calculadora de edad jubilatoria y aportes 2026: ANSES — Tus Cuentas</title>
+  <meta name="description" content="Calculá tu edad jubilatoria, cuánto tiempo te falta para jubilarte y cuántos años de aportes necesitás en Argentina según ANSES (Ley 24.241). 100% privado.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/calculadoras/jubilacion/">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -14,118 +14,251 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"¿A qué edad me puedo jubilar en Argentina?","acceptedAnswer":{"@type":"Answer","text":"En el régimen general, las mujeres se jubilan a los 60 años y los hombres a los 65 años, con 30 años de aportes."}},
-      {"@type":"Question","name":"¿Cuántos años de aportes necesito?","acceptedAnswer":{"@type":"Answer","text":"El régimen general exige 30 años de aportes previsionales."}},
-      {"@type":"Question","name":"¿Qué pasa si no tengo 30 años de aportes?","acceptedAnswer":{"@type":"Answer","text":"Existen moratorias y planes de regularización de aportes, además de regímenes especiales. Conviene consultar en ANSES para evaluar cada caso."}}
+      {
+        "@type": "Question",
+        "name": "¿A qué edad se jubilan las mujeres y los hombres en Argentina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bajo el régimen general de la Ley 24.241 de ANSES, las mujeres se jubilan a los 60 años de edad y los hombres a los 65 años de edad. En ambos casos se exige un mínimo de 30 años de servicios con aportes computables."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué sucede si cumplo la edad pero no llego a los 30 años de aportes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Si se alcanza la edad requerida pero faltan aportes, se puede evaluar el acceso a moratorias previsionales vigentes, el reconocimiento de años por tareas de cuidado de hijos (para mujeres), o la Pensión Universal para el Adulto Mayor (PUAM) a partir de los 65 años."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El trabajador puede optar por seguir trabajando hasta los 70 años?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. El artículo 252 de la Ley de Contrato de Trabajo establece que el empleador solo puede intimar al trabajador a jubilarse una vez que este haya cumplido 70 años de edad, otorgándole un plazo de un año para gestionar el trámite."
+        }
+      }
     ]
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tus Cuentas</span></a>
+      <a class="brand" href="../../index.html">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
+      </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="../../index.html">Inicio</a>
-        <a href="../../index.html#calculadoras">Calculadoras</a>
+        <a href="../../index.html#calculadoras" aria-current="page">Calculadoras</a>
         <a href="../../guias/index.html">Guías</a>
         <a href="../../sobre.html">Sobre nosotros</a>
+        <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../index.html">Inicio</a> › <span>Jubilación</span></nav>
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="../../index.html">Inicio</a> › <a href="../../index.html#calculadoras">Calculadoras</a> › <span>Jubilación</span>
+      </nav>
     </div>
 
+    <!-- Calculadora -->
     <section class="section">
       <div class="container">
-        <h1>Calculadora de jubilación</h1>
-        <p class="lead">Mirá a qué edad te corresponde jubilarte, cuánto falta y cuántos años de aportes te restan.</p>
+        <h1>Estimador de jubilación y aportes (ANSES)</h1>
+        <p class="lead">Ingresá tu fecha de nacimiento, género registral y años aportados para calcular el tiempo restante hacia tu retiro legal.</p>
 
         <form class="calc" id="form-jubilacion" novalidate>
           <div class="calc-grid">
             <div class="field">
               <label for="nacimiento">Fecha de nacimiento</label>
               <input id="nacimiento" type="date" autocomplete="off">
+              <span class="hint">Día, mes y año de nacimiento.</span>
             </div>
 
             <div class="field">
-              <label for="sexo">Sexo registral</label>
+              <label for="sexo">Género registral (Régimen general)</label>
               <select id="sexo">
-                <option value="mujer">Mujer (60 años)</option>
-                <option value="hombre">Hombre (65 años)</option>
+                <option value="mujer">Mujer (Edad jubilatoria: 60 años)</option>
+                <option value="hombre">Hombre (Edad jubilatoria: 65 años)</option>
               </select>
-              <span class="hint">Edad del régimen general. Pueden existir regímenes especiales.</span>
+              <span class="hint">Regímenes especiales (docentes, insalubres) tienen edades menores.</span>
             </div>
 
             <div class="field">
-              <label for="aportes">Años de aportes</label>
+              <label for="aportes">Años de aportes computables acumulados</label>
               <input id="aportes" type="number" inputmode="numeric" min="0" max="50" step="1" value="0">
-              <span class="hint">Aportes previsionales computables.</span>
+              <span class="hint">Aportes en relación de dependencia o monotributo/autónomos.</span>
             </div>
           </div>
 
           <div class="result-actions">
-            <button class="btn" type="submit">Calcular jubilación</button>
+            <button class="btn" type="submit">Calcular tiempo jubilatorio</button>
             <button class="btn btn-secondary btn-small hidden" type="button" id="copiar">Copiar resultado</button>
           </div>
 
           <p class="error hidden" id="error" role="alert"></p>
 
           <div class="result hidden" id="resultado" aria-live="polite">
-            <p class="label" id="resultado-label">Resultado</p>
+            <p class="label">Situación previsional estimada</p>
             <p class="amount" id="resultado-monto">—</p>
             <div class="breakdown" id="desglose"></div>
-            <p class="hint" style="margin-top:12px">Régimen general (Ley 24.241). No considera moratorias, regímenes especiales ni tareas insalubres.</p>
+            <p class="hint" style="margin-top:14px;">Estimación orientativa del régimen nacional ordinario de la Ley 24.241.</p>
           </div>
         </form>
       </div>
     </section>
 
+    <!-- Contexto Editorial Completo -->
     <section class="section">
       <div class="container prose">
-        <h2>Cómo se calcula</h2>
-        <p>En el régimen general se requieren <strong>dos condiciones</strong>:</p>
-        <ul>
-          <li><strong>Edad:</strong> 60 años para mujeres y 65 para hombres.</li>
-          <li><strong>Aportes:</strong> 30 años de servicios con aportes.</li>
-        </ul>
-        <p>La calculadora muestra la edad actual, la fecha estimada en que alcanzás la edad jubilatoria y los años de aportes que te faltan.</p>
-        <p class="note">Hay regímenes especiales (docentes, tareas insalubres, etc.) y moratorias que pueden modificar el resultado. Consultá siempre en ANSES o con un especialista previsional.</p>
-      </div>
-    </section>
+        <h2>Requisitos para jubilarse en Argentina (Ley 24.241)</h2>
+        <p>El sistema previsional argentino administrado por la <strong>ANSES (Administración Nacional de la Seguridad Social)</strong> exige la concurrencia obligatoria de dos requisitos fundamentales para acceder a la jubilación ordinaria en el régimen general:</p>
+        <ol>
+          <li><strong>Edad jubilatoria mínima:</strong>
+            <ul>
+              <li><strong>Mujeres:</strong> 60 años cumplidos (pueden optar por continuar trabajando hasta los 70 años).</li>
+              <li><strong>Hombres:</strong> 65 años cumplidos.</li>
+            </ul>
+          </li>
+          <li><strong>Años de servicios con aportes:</strong> Se requiere un mínimo de <strong>30 años de aportes</strong> registrados en cualquiera de los regímenes reconocidos (relación de dependencia, monotributo, autónomos o cajas provinciales transferidas).</li>
+        </ol>
 
-    <section class="section">
-      <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details><summary>¿A qué edad me jubilo?</summary><div class="faq-body">En el régimen general: mujeres a los 60 años y hombres a los 65.</div></details>
-          <details><summary>¿Cuántos años de aportes necesito?</summary><div class="faq-body">30 años de aportes previsionales.</div></details>
-          <details><summary>¿Si no llego a los 30 años de aportes?</summary><div class="faq-body">Existen moratorias y planes de pago de aportes. ANSES evalúa cada situación particular.</div></details>
-          <details><summary>¿Los jubilados cobran aguinaldo?</summary><div class="faq-body">Sí. Podés calcularlo con nuestra <a href="../aguinaldo/index.html">calculadora de aguinaldo</a>.</div></details>
+        <h3>¿Qué hacer si te faltan años de aportes?</h3>
+        <p>Es muy frecuente que, habiendo alcanzado la edad jubilatoria, no se cuente con los 30 años completos de aportes formales. En ese escenario existen distintas herramientas legales:</p>
+        <ul>
+          <li><strong>Reconocimiento de aportes por tareas de cuidado:</strong> Permite a las mujeres sumar 1 año de aportes por cada hijo biológico nacido vivo (o 2 años en caso de adopción o hijos con discapacidad).</li>
+          <li><strong>Compensación por exceso de edad:</strong> Si tenés más edad que la requerida (por ejemplo, mujer con 62 años u hombre con 67), la ley permite compensar 1 año de aportes faltantes por cada 2 años de exceso de edad sobre el mínimo legal.</li>
+          <li><strong>Pensión Universal para el Adulto Mayor (PUAM):</strong> Para personas de 65 años o más que no reúnan los 30 años de aportes y no tengan otra prestación previsional. Otorga un haber equivalente al 80% de la jubilación mínima de ANSES y cobertura de salud por PAMI.</li>
+        </ul>
+
+        <h2>Cómo se compone el haber jubilatorio inicial</h2>
+        <p>Para quienes reúnen los 30 años de aportes, el haber jubilatorio mensual se calcula mediante la suma de tres prestaciones:</p>
+        <ul>
+          <li><strong>PBU (Prestación Básica Universal):</strong> Un monto fijo que perciben todos los beneficiarios por igual.</li>
+          <li><strong>PC (Prestación Compensatoria):</strong> Remunera los aportes efectuados con anterioridad a 1994 (1,5% por año sobre el promedio de sueldos de los últimos 10 años).</li>
+          <li><strong>PAP (Prestación Adicional por Permanencia):</strong> Remunera los aportes efectuados con posterioridad a 1994 (1,5% por cada año aportado sobre el promedio de los últimos 10 años).</li>
+        </ul>
+
+        <div class="note">
+          <strong>¿Estás cerca de iniciar tu trámite?</strong> Consultá nuestra guía completa sobre <a href="../../guias/jubilacion-tramite-anses/index.html">cómo tramitar la jubilación en ANSES paso a paso</a>: turnos, documentación y revisión de aportes.
         </div>
       </div>
     </section>
 
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes sobre jubilaciones</h2>
+          <p class="section-lead">Pautas sobre intimación patronal, turnos y trámites.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Cómo verifico mis aportes registrados en ANSES?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Podés ingresar con tu CUIL y Clave de la Seguridad Social a la plataforma oficial <strong>Mi ANSES</strong> y dirigirte a la sección <em>Trabajo > Historia Laboral</em>. Allí figura el detalle histórico de aportes declarados por tus empleadores y pagos de monotributo o autónomos.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿El empleador puede despedirme si cumplo la edad jubilatoria?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              No. Por ley (Art. 252 LCT), el empleador solo puede intimar al dependiente a iniciar los trámites jubilatorios cuando este haya alcanzado los <strong>70 años de edad</strong> y reúna los 30 años de aportes de servicio. A partir de esa intimación, la empresa debe mantener el puesto de trabajo durante el plazo de un año.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marco Normativo -->
     <section class="section">
       <div class="container prose">
-        <h2>Fuentes</h2>
+        <h2>Marco normativo de referencia</h2>
         <ul>
-          <li>Ley 24.241 — Sistema Integrado de Jubilaciones y Pensiones.</li>
-          <li>ANSES — Requisitos para jubilarse.</li>
+          <li><strong>Ley N.º 24.241</strong> del Sistema Integrado Previsional Argentino (SIPA).</li>
+          <li><strong>Ley de Contrato de Trabajo N.º 20.744</strong>: Artículo 252 (Régimen de intimación patronal a la jubilación).</li>
+          <li><strong>ANSES (Administración Nacional de la Seguridad Social)</strong>: Resoluciones y reglamentaciones de haberes jubilatorios.</li>
         </ul>
-        <p class="hint">Última actualización: noviembre de 2026.</p>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Tus Cuentas</strong><br><span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span></div>
-      <nav class="footer-links" aria-label="Enlaces legales"><a href="../../guias/index.html">Guías</a><a href="../../sobre.html">Sobre nosotros</a><a href="../../contacto.html">Contacto</a><a href="../../privacidad.html">Privacidad</a></nav>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="../aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="../sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="../indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="../vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="../plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="../dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="../../guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="../../guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="../../guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="../../guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="../../guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="../../guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="../../sobre.html">Sobre el proyecto</a></li>
+            <li><a href="../../contacto.html">Contacto y soporte</a></li>
+            <li><a href="../../privacidad.html">Política de privacidad</a></li>
+            <li><a href="../../terminos.html">Términos y condiciones</a></li>
+            <li><a href="../../descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Estimaciones previsionales orientativas. Para resoluciones oficiales consulte en ANSES.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 

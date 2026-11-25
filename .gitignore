@@ -20,6 +20,9 @@ deploy/
 *.log
 tmp/
 temp/
+tools/
+*.exe
+*.tar.gz
 
 # Secretos (nunca subir claves)
 .env

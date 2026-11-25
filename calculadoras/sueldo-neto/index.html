@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de sueldo neto 2026 — Tus Cuentas</title>
-  <meta name="description" content="Calculá tu sueldo neto en Argentina: descuentos de jubilación, obra social y PAMI sobre el bruto. Estimado en segundos y sin registro.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Calculadora de sueldo neto 2026: sueldo en mano — Tus Cuentas</title>
+  <meta name="description" content="Calculá tu sueldo neto en mano en Argentina: descuentos de jubilación (11%), obra social (3%), PAMI (3%) y sindicato. Estimado en segundos y 100% privado.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/calculadoras/sueldo-neto/">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -14,49 +14,89 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"¿Qué descuentos se aplican al sueldo bruto en Argentina?","acceptedAnswer":{"@type":"Answer","text":"Los aportes del trabajador en relación de dependencia son: jubilación (11%), PAMI (3%) y obra social (3%). Si está afiliado a un sindicato, se suma el 2% de cuota sindical."}},
-      {"@type":"Question","name":"¿La calculadora incluye el Impuesto a las Ganancias?","acceptedAnswer":{"@type":"Answer","text":"No. La calculadora estima los aportes previsionales y de obra social. El Impuesto a las Ganancias depende de la situación personal y de las escalas vigentes."}},
-      {"@type":"Question","name":"¿Cómo se pasa de sueldo bruto a neto?","acceptedAnswer":{"@type":"Answer","text":"Se resta al bruto el total de aportes. Por ejemplo, con los descuentos generales del 17%, el neto es el 83% del bruto."}}
+      {
+        "@type": "Question",
+        "name": "¿Qué descuentos obligatorios se aplican al sueldo bruto en Argentina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Los aportes obligatorios a cargo del trabajador en relación de dependencia suman el 17%: Jubilación SIPA (11%), Obra Social (3%) y Fondo de Jubilados INSSJP/PAMI (3%). Si está afiliado a un sindicato, se adiciona habitualmente entre un 2% y 2,5% de cuota gremial."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se calcula el sueldo neto a partir del bruto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se resta del sueldo bruto el 17% de aportes obligatorios de ley (más la cuota sindical en caso de corresponder). Por ende, el sueldo neto de bolsillo equivale aproximadamente al 83% del importe bruto inicial (u 81% con sindicato)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuál es la diferencia entre sueldo bruto y neto?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El sueldo bruto es la remuneración total pactada antes de impuestos y retenciones de seguridad social. El sueldo neto (o de bolsillo) es el dinero efectivo que el trabajador recibe acreditado en su cuenta bancaria tras deducir los aportes de ley."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué son los conceptos no remunerativos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Son sumas acordadas en paritarias sobre las que no se aplican los descuentos de jubilación ni obra social ordinarios, cobrándose íntegramente en mano, salvo aportes sindicales o asistenciales que pacte cada convenio colectivo."
+        }
+      }
     ]
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tus Cuentas</span></a>
+      <a class="brand" href="../../index.html">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
+      </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="../../index.html">Inicio</a>
-        <a href="../../index.html#calculadoras">Calculadoras</a>
+        <a href="../../index.html#calculadoras" aria-current="page">Calculadoras</a>
         <a href="../../guias/index.html">Guías</a>
         <a href="../../sobre.html">Sobre nosotros</a>
+        <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../index.html">Inicio</a> › <span>Sueldo neto</span></nav>
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="../../index.html">Inicio</a> › <a href="../../index.html#calculadoras">Calculadoras</a> › <span>Sueldo neto</span>
+      </nav>
     </div>
 
+    <!-- Calculadora -->
     <section class="section">
       <div class="container">
-        <h1>Calculadora de sueldo neto</h1>
-        <p class="lead">Ingresá tu sueldo bruto mensual y mirá cuánto te queda después de los aportes. El cálculo se hace en tu navegador.</p>
+        <h1>Calculadora de sueldo neto 2026 (Sueldo en mano)</h1>
+        <p class="lead">Ingresá tu salario bruto mensual y conocé cuánto dinero cobrás efectivamente en mano tras las retenciones previsionales y de salud.</p>
 
         <form class="calc" id="form-sueldo" novalidate>
           <div class="calc-grid">
             <div class="field">
-              <label for="bruto">Sueldo bruto mensual (ARS)</label>
-              <input id="bruto" type="text" inputmode="decimal" data-money min="0" placeholder="Ej.: 850.000" autocomplete="off">
-              <span class="hint">El total antes de descuentos.</span>
+              <label for="bruto">Sueldo bruto mensual remunerativo (ARS)</label>
+              <input id="bruto" type="text" inputmode="decimal" data-money min="0" placeholder="Ej.: 950.000" autocomplete="off">
+              <span class="hint">Es el monto total estipulado en tu contrato o escala antes de los descuentos de ley.</span>
             </div>
           </div>
 
           <label class="check">
             <input type="checkbox" id="sindicato">
-            <span>Estoy afiliado a un sindicato (cuota del 2%)</span>
+            <span>Estoy afiliado a un sindicato gremial (descuento del 2% aprox.)</span>
           </label>
 
           <div class="result-actions">
@@ -67,58 +107,211 @@
           <p class="error hidden" id="error" role="alert"></p>
 
           <div class="result hidden" id="resultado" aria-live="polite">
-            <p class="label">Sueldo neto estimado</p>
+            <p class="label">Sueldo neto en mano estimado</p>
             <p class="amount" id="resultado-monto">$0</p>
             <div class="breakdown" id="desglose"></div>
-            <p class="hint" style="margin-top:12px">No incluye Impuesto a las Ganancias ni otros descuentos particulares.</p>
+            <p class="hint" style="margin-top:14px;">Simulación informativa para relación de dependencia. No computa Impuesto a las Ganancias ni retenciones judiciales particulares.</p>
           </div>
         </form>
       </div>
     </section>
 
+    <!-- Contexto Editorial Completo -->
     <section class="section">
       <div class="container prose">
-        <h2>Cómo se calcula</h2>
-        <p>Al sueldo bruto se le descuentan los aportes del trabajador:</p>
-        <ul>
-          <li><strong>Jubilación:</strong> 11%</li>
-          <li><strong>PAMI:</strong> 3%</li>
-          <li><strong>Obra social:</strong> 3%</li>
-          <li><strong>Sindicato:</strong> 2% (solo si estás afiliado)</li>
-        </ul>
-        <p>Con los descuentos generales, el neto equivale al <strong>83% del bruto</strong> (o al 81% si sumás sindicato).</p>
-        <p class="note">Es una estimación. El Impuesto a las Ganancias, las contribuciones patronales y los adicionales de convenio pueden modificar el resultado final.</p>
-      </div>
-    </section>
+        <h2>¿Cómo se compone el salario en Argentina? Bruto vs. Neto</h2>
+        <p>En el marco del derecho laboral argentino (regido por la <strong>Ley de Contrato de Trabajo N.º 20.744</strong>), cuando un empleador pacta una remuneración con un trabajador o se negocia una escala paritaria, la cifra de referencia es siempre el <strong>sueldo bruto</strong>.</p>
+        <p>El sueldo bruto comprende todos los haberes devengados a favor del empleado: salario básico, presentismo, antigüedad, título profesional, comisiones y horas extras. Sin embargo, por disposición de las leyes de seguridad social, sobre ese importe el empleador debe retener obligatoriamente una serie de aportes con destino al sostenimiento del sistema previsional y de salud pública.</p>
 
-    <section class="section">
-      <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details><summary>¿Qué descuentos se aplican?</summary><div class="faq-body">Jubilación (11%), PAMI (3%) y obra social (3%). Si estás afiliado a un sindicato, se suma el 2% de la cuota sindical.</div></details>
-          <details><summary>¿Incluye Ganancias?</summary><div class="faq-body">No. El Impuesto a las Ganancias depende de tu situación personal, deducciones y escalas vigentes; por eso no se estima acá.</div></details>
-          <details><summary>¿Sirve para jubilados?</summary><div class="faq-body">No exactamente. Los jubilados tienen otro régimen de descuentos (PAMI y obra social), sin los aportes jubilatorios del 11%.</div></details>
+        <h3>Los descuentos obligatorios de ley (El 17%)</h3>
+        <p>Todo trabajador registrado bajo relación de dependencia en el régimen general aporta mensualmente un <strong>17% fijo</strong> sobre sus conceptos remunerativos:</p>
+        <ul>
+          <li><strong>Jubilación (11%):</strong> Destinado al Sistema Integrado Previsional Argentino (SIPA), administrado por ANSES según la Ley N.º 24.241, para la futura jubilación del trabajador.</li>
+          <li><strong>Instituto Nacional de Servicios Sociales para Jubilados y Pensionados - PAMI (3%):</strong> Regulado por la Ley N.º 19.032, financia las prestaciones médico-asistenciales de los adultos mayores.</li>
+          <li><strong>Obra Social (3%):</strong> Ley N.º 23.660, destinado a la cobertura médica del trabajador y su grupo familiar primario a través de la obra social sindical de la actividad o la elegida por opción de traspaso.</li>
+        </ul>
+
+        <h3>Descuentos optativos o de convenio</h3>
+        <ul>
+          <li><strong>Cuota Sindical (2% a 3% promedio):</strong> Se descuenta exclusivamente si el trabajador manifiesta expresamente su voluntad de afiliarse al gremio que representa su rama de actividad.</li>
+          <li><strong>Seguros colectivos o mutuales:</strong> Algunos convenios colectivos (como Comercio, UOCRA o Gastronómicos) incluyen pequeños aportes solidarios o seguros de vida obligatorios.</li>
+        </ul>
+
+        <h2>Tabla comparativa de sueldo bruto a neto (2026)</h2>
+        <p>A continuación se ilustra cuánto dinero neto de bolsillo queda disponible en mano para diferentes niveles de salario bruto con los descuentos estándar de ley:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Sueldo Bruto</th>
+              <th>Jubilación (11%)</th>
+              <th>PAMI (3%)</th>
+              <th>Obra Social (3%)</th>
+              <th>Neto en mano (83%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>$ 500.000</td>
+              <td>−$ 55.000</td>
+              <td>−$ 15.000</td>
+              <td>−$ 15.000</td>
+              <td><strong>$ 415.000</strong></td>
+            </tr>
+            <tr>
+              <td>$ 800.000</td>
+              <td>−$ 88.000</td>
+              <td>−$ 24.000</td>
+              <td>−$ 24.000</td>
+              <td><strong>$ 664.000</strong></td>
+            </tr>
+            <tr>
+              <td>$ 1.100.000</td>
+              <td>−$ 121.000</td>
+              <td>−$ 33.000</td>
+              <td>−$ 33.000</td>
+              <td><strong>$ 913.000</strong></td>
+            </tr>
+            <tr>
+              <td>$ 1.500.000</td>
+              <td>−$ 165.000</td>
+              <td>−$ 45.000</td>
+              <td>−$ 45.000</td>
+              <td><strong>$ 1.245.000</strong></td>
+            </tr>
+            <tr>
+              <td>$ 2.000.000</td>
+              <td>−$ 220.000</td>
+              <td>−$ 60.000</td>
+              <td>−$ 60.000</td>
+              <td><strong>$ 1.660.000</strong></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Diferencia entre aportes del empleado y contribuciones patronales</h2>
+        <p>Es común confundir lo que aporta el trabajador con lo que le cuesta el puesto a la empresa. Lo que figura en tu recibo bajo el concepto de <strong>aportes</strong> (el 17%) se descuenta de tu salario bruto. Adicionalmente, el empleador abona las <strong>contribuciones patronales</strong> (aproximadamente entre un 24% y un 27% adicional sobre el salario bruto), que cubren cargas sociales de asignaciones familiares, fondo de empleo y seguro de riesgos del trabajo (ART).</p>
+
+        <div class="note">
+          <strong>Lectura recomendada:</strong> Si querés aprender a verificar cada renglón de tu liquidación mensual, consultá nuestra guía paso a paso sobre <a href="../../guias/recibo-de-sueldo/index.html">cómo interpretar y leer un recibo de sueldo</a>.
         </div>
       </div>
     </section>
 
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes sobre sueldos</h2>
+          <p class="section-lead">Aclaraciones sobre retenciones, topes previsionales e impuestos salariales.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Existe un tope máximo para los descuentos de jubilación?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Sí. La ley establece una base imponible máxima previsional que ANSES actualiza trimestralmente. Si tu salario bruto supera dicho tope legal, los descuentos del 11% de jubilación y 3% de PAMI se aplican únicamente hasta el límite máximo fijado, y el excedente no sufre retención previsional (aunque sí tributa Impuesto a las Ganancias).
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Las sumas no remunerativas sufren descuentos?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Por definición legal, los conceptos no remunerativos no sufren los descuentos del 17% previsional y de salud ordinario, por lo que el trabajador los percibe de manera íntegra en mano. No obstante, ciertos convenios colectivos disponen expresamente retenciones de cuota asistencial u obra social sobre dichos ítems.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Por qué mi sueldo neto es menor que el 83%?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Esto ocurre cuando en el recibo intervienen otros descuentos específicos: retención del Impuesto a las Ganancias (para salarios alcanzados por la escala), cuota sindical optativa (2%), aportes adicionales de convenio colectivo, anticipos de sueldo solicitados previamente o embargos judiciales.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marco Normativo -->
     <section class="section">
       <div class="container prose">
-        <h2>Fuentes</h2>
+        <h2>Marco normativo de referencia</h2>
         <ul>
-          <li>Ley 24.241 (Sistema Integrado de Jubilaciones y Pensiones).</li>
-          <li>Ley 23.660 (Obras Sociales).</li>
-          <li>Ley 19.032 (PAMI).</li>
+          <li><strong>Ley N.º 20.744</strong> de Contrato de Trabajo (Régimen de remuneraciones, Art. 103 y concordantes).</li>
+          <li><strong>Ley N.º 24.241</strong> del Sistema Integrado de Jubilaciones y Pensiones.</li>
+          <li><strong>Ley N.º 23.660</strong> y Ley N.º 23.661 de Obras Sociales y Sistema Nacional del Seguro de Salud.</li>
         </ul>
-        <p class="hint">Última actualización: noviembre de 2026.</p>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Tus Cuentas</strong><br><span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span></div>
-      <nav class="footer-links" aria-label="Enlaces legales"><a href="../../guias/index.html">Guías</a><a href="../../sobre.html">Sobre nosotros</a><a href="../../contacto.html">Contacto</a><a href="../../privacidad.html">Privacidad</a></nav>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="../aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="../sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="../indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="../vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="../plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="../dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="../../guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="../../guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="../../guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="../../guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="../../guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="../../guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="../../sobre.html">Sobre el proyecto</a></li>
+            <li><a href="../../contacto.html">Contacto y soporte</a></li>
+            <li><a href="../../privacidad.html">Política de privacidad</a></li>
+            <li><a href="../../terminos.html">Términos y condiciones</a></li>
+            <li><a href="../../descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Estimaciones y simulaciones orientativas con base en la normativa argentina vigente.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 

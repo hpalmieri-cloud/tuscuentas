@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tus Cuentas — Calculadoras y trámites simples, gratis y sin vueltas</title>
-  <meta name="description" content="Calculadoras gratis de aguinaldo, sueldo neto, indemnización y más. Sin registro, sin cookies y sin vueltas. Hecho para Argentina.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Tus Cuentas — Calculadoras y trámites simples para Argentina</title>
+  <meta name="description" content="Calculadoras gratis para Argentina: aguinaldo 2026, sueldo neto, indemnización, vacaciones, monotributo ARCA, plazo fijo y dólar. 100% privado y sin registro.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/">
   <link rel="stylesheet" href="assets/styles.css">
   <script type="application/ld+json">
@@ -14,231 +14,571 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Tus Cuentas",
-    "description": "Calculadoras y trámites simples para Argentina, gratis y sin registro.",
+    "url": "https://tuscuentas.com.ar/",
+    "description": "Calculadoras financieras, laborales y trámites para Argentina. Sin registro, gratuitas y con normativa oficial actualizada.",
     "inLanguage": "es-AR"
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">T</span>
-        <span>Tus Cuentas</span>
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
       </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="index.html" aria-current="page">Inicio</a>
         <a href="#calculadoras">Calculadoras</a>
-        <a href="guias/index.html">Guías</a>
-        <a href="#por-que">Por qué</a>
+        <a href="#guias">Guías</a>
+        <a href="#por-que">Por qué elegirnos</a>
         <a href="sobre.html">Sobre nosotros</a>
+        <a href="contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
+    <!-- Hero con buscador y confianza -->
     <section class="hero">
-      <div class="container">
-        <span class="badge">Gratis · Sin registro · Cálculo local</span>
-        <h1>Cuentas claras,<br>en un minuto.</h1>
-        <p>Calculadoras simples para el día a día en Argentina. Ingresás tus datos, ves el resultado y listo: no guardamos nada.</p>
-        <a class="btn" href="calculadoras/aguinaldo/index.html">Calcular mi aguinaldo →</a>
+      <div class="container hero-content">
+        <div class="badge-trust">
+          <span class="badge-dot"></span>
+          <span>Argentina 2026 · Normativa oficial · 100% Privado</span>
+        </div>
+        <h1>Cuentas claras y sin vueltas <span>en un minuto</span>.</h1>
+        <p>Calculadoras simples y precisas para tu trabajo y tus finanzas cotidianas en Argentina. Todo se procesa en tu navegador: sin registrarte y sin guardar tus datos personales.</p>
+        
+        <!-- Buscador en tiempo real -->
+        <div class="search-wrapper">
+          <div class="search-box">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="home-calc-search" class="search-input" placeholder="¿Qué querés calcular hoy? Ej: aguinaldo, sueldo neto, dólar, plazo fijo..." autocomplete="off">
+            <button type="button" id="search-clear-btn" class="search-clear" aria-label="Borrar búsqueda">✕</button>
+          </div>
+        </div>
+
+        <!-- Sugerencias directas -->
+        <div class="quick-tags">
+          <span class="quick-tags-label">Popular:</span>
+          <a href="#calculadoras" class="quick-tag" data-search="aguinaldo">Aguinaldo 2026</a>
+          <a href="#calculadoras" class="quick-tag" data-search="sueldo neto">Sueldo neto</a>
+          <a href="#calculadoras" class="quick-tag" data-search="dólar">Dólar hoy</a>
+          <a href="#calculadoras" class="quick-tag" data-search="monotributo">Monotributo ARCA</a>
+          <a href="#calculadoras" class="quick-tag" data-search="indemnización">Indemnización</a>
+          <a href="#calculadoras" class="quick-tag" data-search="plazo fijo">Plazo fijo</a>
+        </div>
       </div>
     </section>
 
+    <!-- Sección de Calculadoras -->
     <section class="section" id="calculadoras">
       <div class="container">
-        <h2>Calculadoras</h2>
-        <p class="lead">Empezamos por las consultas más frecuentes. Cada calculadora explica el resultado y cita la fuente oficial.</p>
-        <div class="grid">
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Aguinaldo (SAC)</h3>
-            <p>Sueldo bruto, proporcional por días trabajados y estimado en mano.</p>
-            <a href="calculadoras/aguinaldo/index.html">Calcular →</a>
+        <div class="section-header">
+          <h2 class="section-title">Calculadoras financieras y laborales</h2>
+          <p class="section-lead">Elegí la herramienta que necesitás. Cada cálculo desglosa los conceptos, explica el resultado y cita la legislación vigente.</p>
+          
+          <!-- Filtros por categoría -->
+          <div class="filter-bar">
+            <button type="button" class="filter-btn active" data-filter="all">
+              <span>Todas las calculadoras</span>
+              <span class="filter-count">13</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="laboral">
+              <span>💼 Laboral y Sueldos</span>
+              <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="ahorro">
+              <span>📈 Ahorro e Inversión</span>
+              <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="impuesto">
+              <span>🏛️ Impuestos y ARCA</span>
+              <span class="filter-count">3</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mensaje si no hay resultados en la búsqueda -->
+        <div id="no-results-msg" style="display:none; text-align:center; padding: 40px 20px; background:#fff; border-radius:14px; border:1px solid #e2e8f0; margin-bottom: 24px;">
+          <p style="font-size:1.2rem; font-weight:700; margin-bottom:6px;">No encontramos calculadoras con esa búsqueda</p>
+          <p style="color:#64748b; margin:0;">Probá con palabras como "aguinaldo", "sueldo", "despido", "monotributo" o "dólar".</p>
+        </div>
+
+        <!-- Grid de Tarjetas -->
+        <div class="grid-calculators">
+          
+          <!-- 1. Aguinaldo -->
+          <article class="card-calc" data-category="laboral" data-title="Aguinaldo SAC sueldo anual complementario" data-keywords="sac aguinaldo proporcional junio diciembre mejor sueldo salario ley 20744 27073">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <line x1="12" y1="8" x2="12" y2="16"></line>
+                  <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Laboral · Ley 27.073</span>
+            </div>
+            <h3><a href="calculadoras/aguinaldo/index.html">Aguinaldo (SAC) 2026</a></h3>
+            <p>Calculá la cuota de junio o diciembre a partir del mejor sueldo bruto y los días trabajados en el semestre.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 30 seg</span>
+              <a class="card-action-link" href="calculadoras/aguinaldo/index.html">Calcular aguinaldo →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Sueldo neto</h3>
-            <p>Aportes, obra social, PAMI y sindicato sobre el salario bruto.</p>
-            <a href="calculadoras/sueldo-neto/index.html">Calcular →</a>
+
+          <!-- 2. Sueldo Neto -->
+          <article class="card-calc" data-category="laboral" data-title="Sueldo neto en mano salario bolsillo" data-keywords="sueldo neto bruto en mano aportes jubilacion obra social pami sindicato recibo descuento">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"></path>
+                  <path d="M3 5v14a2 2 0 0 0 2 2h16v-5"></path>
+                  <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"></path>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Laboral · Aportes ley</span>
+            </div>
+            <h3><a href="calculadoras/sueldo-neto/index.html">Sueldo neto en mano</a></h3>
+            <p>Convertí tu sueldo bruto en neto estimando los descuentos obligatorios del 17% (jubilación, obra social y PAMI) y sindicato.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 1 min</span>
+              <a class="card-action-link" href="calculadoras/sueldo-neto/index.html">Calcular sueldo neto →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Indemnización</h3>
-            <p>Estimación por despido sin justa causa: antigüedad y preaviso.</p>
-            <a href="calculadoras/indemnizacion/index.html">Calcular →</a>
+
+          <!-- 3. Dólar -->
+          <article class="card-calc" data-category="ahorro" data-title="Dolar cotizacion blue oficial mep ccl tarjeta" data-keywords="dolar divisas blue oficial mep ccl tarjeta cambio pesos cotizacion dolarapi">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-ahorro" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"></line>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+              </div>
+              <span class="badge-tag tag-ahorro">Finanzas · En vivo</span>
+            </div>
+            <h3><a href="calculadoras/dolar/index.html">Conversor de Dólar</a></h3>
+            <p>Convertí pesos a dólares o viceversa con cotizaciones actualizadas del día: blue, oficial, MEP, CCL y tarjeta.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ En tiempo real</span>
+              <a class="card-action-link" href="calculadoras/dolar/index.html">Convertir divisas →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Vacaciones</h3>
-            <p>Días según antigüedad y pago estimado del período.</p>
-            <a href="calculadoras/vacaciones/index.html">Calcular →</a>
+
+          <!-- 4. Monotributo -->
+          <article class="card-calc" data-category="impuesto" data-title="Monotributo ARCA AFIP categorias cuota escala" data-keywords="monotributo arca afip escalas categoria cuota mensual servicios comercio facturacion 2026">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-impuesto" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <span class="badge-tag tag-impuesto">ARCA · Escalas 2026</span>
+            </div>
+            <h3><a href="calculadoras/monotributo/index.html">Monotributo ARCA 2026</a></h3>
+            <p>Conocé tu categoría según tu facturación anual estimada y el valor exacto de la cuota mensual a abonar.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 1 min</span>
+              <a class="card-action-link" href="calculadoras/monotributo/index.html">Ver mi categoría →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Plazo fijo</h3>
-            <p>Interés, monto final y tasa efectiva según TNA y días.</p>
-            <a href="calculadoras/plazo-fijo/index.html">Calcular →</a>
+
+          <!-- 5. Indemnización por despido -->
+          <article class="card-calc" data-category="laboral" data-title="Indemnizacion despido sin causa liquidacion final" data-keywords="indemnizacion despido art 245 lct antiguedad preaviso integracion mes renuncia finiquito">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Laboral · Art. 245 LCT</span>
+            </div>
+            <h3><a href="calculadoras/indemnizacion/index.html">Indemnización por despido</a></h3>
+            <p>Simulá la liquidación por despido sin causa: indemnización por antigüedad, preaviso e integración del mes.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 1 min</span>
+              <a class="card-action-link" href="calculadoras/indemnizacion/index.html">Calcular indemnización →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Cuota de préstamo</h3>
-            <p>Cuota fija con sistema francés, total e intereses.</p>
-            <a href="calculadoras/prestamo/index.html">Calcular →</a>
+
+          <!-- 6. Plazo Fijo -->
+          <article class="card-calc" data-category="ahorro" data-title="Plazo fijo intereses rendimiento tna tea banco" data-keywords="plazo fijo intereses rendimiento banco tna tea dias ganancia inversion uva">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-ahorro" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-4c1-.5 1.7-1 2-2h1l1-3c0-2-1.5-3-3-3z"></path>
+                </svg>
+              </div>
+              <span class="badge-tag tag-ahorro">Ahorro · Tasas BCRA</span>
+            </div>
+            <h3><a href="calculadoras/plazo-fijo/index.html">Plazo fijo en pesos</a></h3>
+            <p>Calculá cuánto ganás en intereses según el capital depositado, el plazo en días y la TNA informada por tu banco.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 30 seg</span>
+              <a class="card-action-link" href="calculadoras/plazo-fijo/index.html">Calcular intereses →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>IVA</h3>
-            <p>Agregá o quitá el 21%, 10,5% o 27% de cualquier monto.</p>
-            <a href="calculadoras/iva/index.html">Calcular →</a>
+
+          <!-- 7. Vacaciones -->
+          <article class="card-calc" data-category="laboral" data-title="Vacaciones dias correspondientes plus vacacional" data-keywords="vacaciones dias descanso plus vacacional divisor 25 antiguedad ley de contrato de trabajo">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="5"></circle>
+                  <line x1="12" y1="1" x2="12" y2="3"></line>
+                  <line x1="12" y1="21" x2="12" y2="23"></line>
+                  <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                  <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                  <line x1="1" y1="12" x2="3" y2="12"></line>
+                  <line x1="21" y1="12" x2="23" y2="12"></line>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Laboral · Art. 150 LCT</span>
+            </div>
+            <h3><a href="calculadoras/vacaciones/index.html">Días y pago de vacaciones</a></h3>
+            <p>Conocé los días corridos de descanso que te corresponden por antigüedad y el pago estimado con el divisor 25.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 30 seg</span>
+              <a class="card-action-link" href="calculadoras/vacaciones/index.html">Calcular vacaciones →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Porcentajes</h3>
-            <p>Porcentaje de un número, proporción y variación entre valores.</p>
-            <a href="calculadoras/porcentaje/index.html">Calcular →</a>
+
+          <!-- 8. Horas Extras -->
+          <article class="card-calc" data-category="laboral" data-title="Horas extras recargo 50 100 fin de semana feriado" data-keywords="horas extras 50% 100% recargo suplementario sabado domingo feriado valor hora sueldo">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Laboral · Ley 20.744</span>
+            </div>
+            <h3><a href="calculadoras/horas-extras/index.html">Horas extras 50% y 100%</a></h3>
+            <p>Calculá el valor exacto de tus horas suplementarias en días hábiles (50%) y en sábados, domingos o feriados (100%).</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 45 seg</span>
+              <a class="card-action-link" href="calculadoras/horas-extras/index.html">Calcular horas extras →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Monotributo</h3>
-            <p>Categoría según facturación y cuota mensual vigente de ARCA.</p>
-            <a href="calculadoras/monotributo/index.html">Calcular →</a>
+
+          <!-- 9. Préstamo -->
+          <article class="card-calc" data-category="ahorro" data-title="Cuota de prestamo sistema frances credito simulador" data-keywords="prestamo credito cuota fija sistema frances intereses capital amortizacion banco">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-ahorro" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v4M12 14v4M16 14v4"></path>
+                </svg>
+              </div>
+              <span class="badge-tag tag-ahorro">Créditos · Francés</span>
+            </div>
+            <h3><a href="calculadoras/prestamo/index.html">Cuota de préstamo</a></h3>
+            <p>Simulá créditos personales o bancarios con sistema francés: cuota mensual constante, costo total e intereses a pagar.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 45 seg</span>
+              <a class="card-action-link" href="calculadoras/prestamo/index.html">Simular cuota →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Jubilación</h3>
-            <p>Edad jubilatoria, tiempo restante y años de aportes faltantes.</p>
-            <a href="calculadoras/jubilacion/index.html">Calcular →</a>
+
+          <!-- 10. Interés Compuesto -->
+          <article class="card-calc" data-category="ahorro" data-title="Interes compuesto capitalizacion rendimientos inversion" data-keywords="interes compuesto aportes mensuales inversion exponencial capitalizacion fondos fci">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-ahorro" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <span class="badge-tag tag-ahorro">Inversión · Rendimientos</span>
+            </div>
+            <h3><a href="calculadoras/interes-compuesto/index.html">Interés compuesto</a></h3>
+            <p>Proyectá el crecimiento de tus ahorros combinando capital inicial, aportes mensuales periódicos y tasa de rentabilidad anual.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 1 min</span>
+              <a class="card-action-link" href="calculadoras/interes-compuesto/index.html">Proyectar ahorro →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Dólar</h3>
-            <p>Convertí pesos y dólares con la cotización del día: oficial, blue, MEP y más.</p>
-            <a href="calculadoras/dolar/index.html">Calcular →</a>
+
+          <!-- 11. Jubilación -->
+          <article class="card-calc" data-category="laboral" data-title="Jubilacion edad jubilatoria anses aportes faltantes" data-keywords="jubilacion edad 60 65 anses aportes anos moratoria previsional retiro">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-laboral" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <span class="badge-tag tag-laboral">Previsional · ANSES</span>
+            </div>
+            <h3><a href="calculadoras/jubilacion/index.html">Estimador de jubilación</a></h3>
+            <p>Consultá la edad de retiro legal según tu género (60/65 años), el tiempo restante y cuántos años de aporte te faltan.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 45 seg</span>
+              <a class="card-action-link" href="calculadoras/jubilacion/index.html">Ver tiempo para jubilarme →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Interés compuesto</h3>
-            <p>Capital, aportes mensuales y tasa anual efectiva.</p>
-            <a href="calculadoras/interes-compuesto/index.html">Calcular →</a>
+
+          <!-- 12. IVA -->
+          <article class="card-calc" data-category="impuesto" data-title="IVA impuesto al valor agregado 21 10.5 27 factura" data-keywords="iva 21 10.5 27 factura ticket consumidor final afip arca neto bruto">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-impuesto" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="19" y1="5" x2="5" y2="19"></line>
+                  <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                  <circle cx="17.5" cy="17.5" r="2.5"></circle>
+                </svg>
+              </div>
+              <span class="badge-tag tag-impuesto">Comercio · Alícuotas</span>
+            </div>
+            <h3><a href="calculadoras/iva/index.html">Calculadora de IVA</a></h3>
+            <p>Agregá o discriminá fácilmente el 21%, 10,5% o 27% sobre cualquier importe para facturación o compras comerciales.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 20 seg</span>
+              <a class="card-action-link" href="calculadoras/iva/index.html">Calcular IVA →</a>
+            </div>
           </article>
-          <article class="card">
-            <span class="tag">Disponible</span>
-            <h3>Horas extras</h3>
-            <p>Adicional bruto al 50% y al 100% según tu sueldo.</p>
-            <a href="calculadoras/horas-extras/index.html">Calcular →</a>
+
+          <!-- 13. Porcentajes -->
+          <article class="card-calc" data-category="ahorro" data-title="Porcentajes descuentos aumentos variacion porcentaje" data-keywords="porcentajes descuentos promociones aumento inflacion variacion proporcion calcular">
+            <div class="card-calc-top">
+              <div class="card-icon-wrap icon-ahorro" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="2" y1="10" x2="22" y2="10"></line>
+                </svg>
+              </div>
+              <span class="badge-tag tag-ahorro">Matemática cotidiana</span>
+            </div>
+            <h3><a href="calculadoras/porcentaje/index.html">Calculadora de porcentajes</a></h3>
+            <p>Calculá aumentos, descuentos por compras al contado, variaciones entre dos números o la proporción exacta de un valor.</p>
+            <div class="card-calc-footer">
+              <span class="card-meta-time">⏱️ 20 seg</span>
+              <a class="card-action-link" href="calculadoras/porcentaje/index.html">Calcular porcentaje →</a>
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <section class="section" id="guias">
+    <!-- Sección de Guías Prácticas -->
+    <section class="section section-guides" id="guias">
       <div class="container">
-        <h2>Guías paso a paso</h2>
-        <p class="lead">Explicaciones claras para acompañar los números: trámites, recibos y fechas de pago.</p>
-        <div class="grid">
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Cómo se calcula el aguinaldo</h3>
-            <p>Fórmula, ejemplos, pagos proporcionales y fechas de cobro.</p>
-            <a href="guias/aguinaldo-como-se-calcula/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Leer un recibo de sueldo</h3>
-            <p>Haberes, descuentos, contribuciones y cómo detectar errores.</p>
-            <a href="guias/recibo-de-sueldo/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Monotributo paso a paso</h3>
-            <p>Inscripción en ARCA, categorías y recategorización.</p>
-            <a href="guias/monotributo-como-inscribirse/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Trámite de jubilación</h3>
-            <p>Requisitos, turno en ANSES, documentación y aportes faltantes.</p>
-            <a href="guias/jubilacion-tramite-anses/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Indemnización por despido</h3>
-            <p>Fórmula del art. 245, preaviso, integración del mes y ejemplos.</p>
-            <a href="guias/indemnizacion-por-despido/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Vacaciones: cuántos días</h3>
-            <p>Días según antigüedad y cómo se calcula el pago con el divisor 25.</p>
-            <a href="guias/vacaciones-cuantos-dias/index.html">Leer guía →</a>
-          </article>
-          <article class="card">
-            <span class="tag">Guía</span>
-            <h3>Horas extras al 50% y 100%</h3>
-            <p>Qué días llevan cada recargo, cómo se calcula el valor hora y errores.</p>
-            <a href="guias/horas-extras/index.html">Leer guía →</a>
-          </article>
+        <div class="section-header">
+          <h2 class="section-title">Guías paso a paso y trámites claros</h2>
+          <p class="section-lead">Acompañamos los números con artículos detallados y redactados con claridad para resolver trámites, reclamos y dudas frecuentes.</p>
         </div>
-        <p style="margin-top:20px"><a class="btn btn-secondary" href="guias/index.html">Ver todas las guías</a></p>
+
+        <div class="grid-guides">
+          
+          <a href="guias/aguinaldo-como-se-calcula/index.html" class="card-guide">
+            <span class="guide-pill">Laboral · 5 min de lectura</span>
+            <h3>Cómo se calcula el aguinaldo 2026</h3>
+            <p>Fórmula legal oficial, cálculo con menos de 6 meses, fechas límite de pago y qué descuentos aplican al cobrarlo.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+          <a href="guias/recibo-de-sueldo/index.html" class="card-guide">
+            <span class="guide-pill">Laboral · 6 min de lectura</span>
+            <h3>Cómo leer un recibo de sueldo</h3>
+            <p>Identificá haberes remunerativos, adicionales de convenio, deducciones del 17% y cómo detectar retenciones erróneas.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+          <a href="guias/monotributo-como-inscribirse/index.html" class="card-guide">
+            <span class="guide-pill">ARCA / AFIP · 7 min de lectura</span>
+            <h3>Monotributo: cómo inscribirse</h3>
+            <p>Guía paso a paso desde el CUIT y la Clave Fiscal hasta la facturación electrónica y la elección de la obra social.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+          <a href="guias/indemnizacion-por-despido/index.html" class="card-guide">
+            <span class="guide-pill">Legal laboral · 8 min de lectura</span>
+            <h3>Indemnización por despido sin justa causa</h3>
+            <p>Análisis del Art. 245 de la LCT, omisión de preaviso, integración del mes de despido y topes jurisprudenciales.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+          <a href="guias/vacaciones-cuantos-dias/index.html" class="card-guide">
+            <span class="guide-pill">Laboral · 4 min de lectura</span>
+            <h3>Vacaciones: cuántos días te corresponden</h3>
+            <p>Escala de días según los años de servicio, notificación obligatoria del empleador y el plus del divisor 25.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+          <a href="guias/horas-extras/index.html" class="card-guide">
+            <span class="guide-pill">Laboral · 5 min de lectura</span>
+            <h3>Horas extras al 50% y al 100%</h3>
+            <p>Cuándo se paga cada recargo, cómo obtener el valor de la hora normal y qué hacer si no te las liquidan correctamente.</p>
+            <span class="guide-read-more">Leer guía explicativa →</span>
+          </a>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a class="btn btn-secondary" href="guias/index.html">Ver todas las guías y artículos publicados →</a>
+        </div>
       </div>
     </section>
 
+    <!-- Sección de Confianza y Privacidad -->
     <section class="section" id="por-que">
       <div class="container">
-        <h2>¿Por qué este sitio?</h2>
-        <p class="lead">Porque calcular no debería requerir registrarte, aceptar cookies ni dejar tus datos en algún servidor.</p>
-        <div class="grid">
-          <article class="card">
-            <h3>Sin datos</h3>
-            <p>Todo el cálculo ocurre en tu navegador. No hay cuentas ni base de datos de usuarios.</p>
-          </article>
-          <article class="card">
-            <h3>Liviano</h3>
-            <p>Páginas estáticas que cargan en segundos, incluso con conexión lenta.</p>
-          </article>
-          <article class="card">
-            <h3>Con fuente</h3>
-            <p>Cada resultado se explica y se apoya en la normativa o el organismo oficial.</p>
-          </article>
+        <div class="section-header">
+          <h2 class="section-title">¿Por qué confiar en Tus Cuentas?</h2>
+          <p class="section-lead">Diseñamos este espacio pensando en la sencillez, la privacidad del usuario y el rigor de la normativa argentina.</p>
+        </div>
+
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">🔒</div>
+            <h3>100% Privado y en tu equipo</h3>
+            <p>Todos los cálculos se realizan localmente en tu navegador. Tus sueldos, importes y ahorros nunca se guardan en ningún servidor ni se comparten con nadie.</p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">📜</div>
+            <h3>Normativa Argentina Vigente</h3>
+            <p>Todas nuestras herramientas se basan en leyes oficiales: Ley de Contrato de Trabajo 20.744, resoluciones de ARCA (ex AFIP) y normativas del BCRA.</p>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon" aria-hidden="true">⚡</div>
+            <h3>Rápido, libre y sin registro</h3>
+            <p>Sin usuarios ni contraseñas, sin descargas obligatorias y sin trampas. Entrás, ingresás tus cifras y tenés el resultado claro al instante.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
       <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details>
-            <summary>¿Es gratis de verdad?</summary>
-            <div class="faq-body">Sí. No hay versión paga ni registro obligatorio. El sitio se sostiene con publicidad y enlaces de afiliado, siempre identificados.</div>
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes</h2>
+          <p class="section-lead">Resolvemos tus dudas sobre cómo funciona el sitio, cómo se financia y cómo protegemos tus datos.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿El uso de las calculadoras es 100% gratuito?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Sí, todas las calculadoras y guías de Tus Cuentas son totalmente gratuitas y de acceso irrestricto. No existen versiones de pago, suscripciones ni barreras de acceso. El portal se sostiene exclusivamente mediante publicidad transparente de Google AdSense.
+            </div>
           </details>
-          <details>
-            <summary>¿Guardan mis datos?</summary>
-            <div class="faq-body">No. Los cálculos se hacen en tu navegador y no se envían a ningún servidor. No usamos cookies propias de seguimiento; la publicidad de terceros puede usar cookies, como se explica en la política de privacidad.</div>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Guardan o registran los sueldos que ingreso?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              No, en lo absoluto. El código de las calculadoras funciona con JavaScript dentro de tu propio navegador web (celular, tablet o computadora). Los valores que ingresás jamás viajan por internet ni son almacenados en ninguna base de datos.
+            </div>
           </details>
-          <details>
-            <summary>¿Los resultados son oficiales?</summary>
-            <div class="faq-body">Son estimaciones informativas basadas en la normativa vigente. Para liquidaciones oficiales, consultá con un contador o el organismo correspondiente.</div>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Los resultados reemplazan a un contador o abogado?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              No. Nuestros cálculos son simulaciones estimativas y de orientación pedagógica con base en las leyes vigentes. Los convenios colectivos específicos (CCT), acuerdos paritarios particulares o situaciones judiciales requieren siempre la intervención de un profesional matriculado.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Cómo puedo reportar una sugerencia o actualización?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Revisamos periódicamente los cambios de tasas y escalas tributarias. Si detectás algún valor desactualizado o tenés una sugerencia de herramienta, podés escribirnos directamente a través de nuestra página de <a href="contacto.html">contacto</a>.
+            </div>
           </details>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo e Institucional -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>Tus Cuentas</strong><br>
-        <span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="calculadoras/aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="calculadoras/sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="calculadoras/indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="calculadoras/vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="calculadoras/plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="calculadoras/dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="sobre.html">Sobre el proyecto</a></li>
+            <li><a href="contacto.html">Contacto y soporte</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="terminos.html">Términos y condiciones</a></li>
+            <li><a href="descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
       </div>
-      <nav class="footer-links" aria-label="Enlaces legales">
-        <a href="guias/index.html">Guías</a><a href="sobre.html">Sobre nosotros</a>
-        <a href="contacto.html">Contacto</a>
-        <a href="privacidad.html">Privacidad</a>
-      </nav>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Las herramientas brindan estimaciones y simulaciones orientativas con base en las normas de la República Argentina. No constituyen asesoramiento legal, contable ni vinculante.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 

@@ -1,22 +1,26 @@
-// Utilidades mínimas y compartidas del sitio.
+// Utilidades principales y funciones compartidas de Tus Cuentas
 (function () {
   "use strict";
 
-  // Año dinámico en el footer.
+  // Año dinámico en footer
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
   });
 
-  // Copiar al portapapeles con aviso simple.
+  // Copiar al portapapeles con micro-aviso
   window.copyText = function (text, btn) {
     if (!text) return;
     var done = function () {
       if (!btn) return;
       var original = btn.textContent;
       btn.textContent = "¡Copiado!";
+      btn.style.backgroundColor = "#059669";
+      btn.style.color = "#ffffff";
       setTimeout(function () {
         btn.textContent = original;
-      }, 1600);
+        btn.style.backgroundColor = "";
+        btn.style.color = "";
+      }, 1800);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done).catch(function () {
@@ -44,7 +48,7 @@
     document.body.removeChild(ta);
   }
 
-  // Formato de moneda argentina.
+  // Formato de moneda argentina
   window.formatARS = function (n) {
     return new Intl.NumberFormat("es-AR", {
       style: "currency",
@@ -56,7 +60,6 @@
   // ---------------------------------------------------------------
   // Formato de dinero en inputs: "$ 1.234.567,89"
   // ---------------------------------------------------------------
-
   function formatMoneyString(raw, maxDecimals) {
     var cleaned = String(raw == null ? "" : raw).replace(/[^\d,]/g, "");
     if (!cleaned) return "";
@@ -140,5 +143,104 @@
     });
   }
 
-  initMoneyInputs();
+  // ---------------------------------------------------------------
+  // Buscador y Filtros dinámicos en Portada
+  // ---------------------------------------------------------------
+  function initHomeFilters() {
+    var searchInput = document.getElementById("home-calc-search");
+    var clearBtn = document.getElementById("search-clear-btn");
+    var filterBtns = document.querySelectorAll(".filter-btn");
+    var cards = document.querySelectorAll(".card-calc");
+    var noResultsMsg = document.getElementById("no-results-msg");
+
+    if (!cards.length) return;
+
+    var currentCategory = "all";
+    var currentQuery = "";
+
+    function filterCards() {
+      var visibleCount = 0;
+      var query = currentQuery.toLowerCase().trim();
+
+      cards.forEach(function (card) {
+        var category = card.getAttribute("data-category") || "";
+        var title = (card.getAttribute("data-title") || "").toLowerCase();
+        var keywords = (card.getAttribute("data-keywords") || "").toLowerCase();
+        var text = card.textContent.toLowerCase();
+
+        var matchesCategory = (currentCategory === "all" || category === currentCategory);
+        var matchesQuery = !query || title.indexOf(query) !== -1 || keywords.indexOf(query) !== -1 || text.indexOf(query) !== -1;
+
+        if (matchesCategory && matchesQuery) {
+          card.style.display = "";
+          visibleCount++;
+        } else {
+          card.style.display = "none";
+        }
+      });
+
+      if (noResultsMsg) {
+        noResultsMsg.style.display = visibleCount === 0 ? "block" : "none";
+      }
+
+      if (clearBtn) {
+        clearBtn.style.display = query.length > 0 ? "inline-block" : "none";
+      }
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", function () {
+        currentQuery = this.value;
+        filterCards();
+      });
+    }
+
+    if (clearBtn) {
+      clearBtn.addEventListener("click", function () {
+        if (searchInput) {
+          searchInput.value = "";
+          currentQuery = "";
+          searchInput.focus();
+        }
+        filterCards();
+      });
+    }
+
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        filterBtns.forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        currentCategory = btn.getAttribute("data-filter") || "all";
+        filterCards();
+      });
+    });
+
+    // Clics en sugerencias rápidas (quick-tags)
+    document.querySelectorAll(".quick-tag").forEach(function (tag) {
+      tag.addEventListener("click", function (e) {
+        var query = tag.getAttribute("data-search");
+        if (query && searchInput) {
+          e.preventDefault();
+          searchInput.value = query;
+          currentQuery = query;
+          filterCards();
+          var calcSection = document.getElementById("calculadoras");
+          if (calcSection) {
+            calcSection.scrollIntoView({ behavior: "smooth" });
+          }
+        }
+      });
+    });
+  }
+
+  // Inicializar todo al cargar el DOM
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () {
+      initMoneyInputs();
+      initHomeFilters();
+    });
+  } else {
+    initMoneyInputs();
+    initHomeFilters();
+  }
 })();

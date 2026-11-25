@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de porcentajes — Tus Cuentas</title>
-  <meta name="description" content="Calculá porcentajes en segundos: cuánto es X% de un número, qué porcentaje representa una parte y la variación entre dos valores.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Calculadora de porcentajes: descuentos, aumentos y variación — Tus Cuentas</title>
+  <meta name="description" content="Calculá porcentajes online de forma rápida: descuentos por pago al contado, incrementos salariales, inflación y variación entre valores. 100% privado y sin registro.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/calculadoras/porcentaje/">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -14,91 +14,123 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"¿Cómo se calcula el porcentaje de un número?","acceptedAnswer":{"@type":"Answer","text":"Se multiplica el número por el porcentaje y se divide por 100. Por ejemplo, el 20% de 150 es 150 × 20 ÷ 100 = 30."}},
-      {"@type":"Question","name":"¿Cómo saber qué porcentaje es una parte del total?","acceptedAnswer":{"@type":"Answer","text":"Se divide la parte por el total y se multiplica por 100. Por ejemplo, 30 sobre 150 es 20%."}},
-      {"@type":"Question","name":"¿Cómo se calcula la variación porcentual?","acceptedAnswer":{"@type":"Answer","text":"Se resta el valor inicial al final, se divide por el valor inicial y se multiplica por 100."}}
+      {
+        "@type": "Question",
+        "name": "¿Cómo se calcula el porcentaje de un número?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se multiplica el número base por el porcentaje deseado y se divide el resultado por 100. Por ejemplo, el 15% de 80.000 es (80.000 × 15) ÷ 100 = 12.000."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo se calcula la variación porcentual entre dos precios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se resta el valor inicial al valor final, se divide esa diferencia por el valor inicial y se multiplica por 100: [(Valor Final − Valor Inicial) ÷ Valor Inicial] × 100."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo calcular un descuento en compras?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Para calcular el precio con descuento, se multiplica el precio original por (1 − Descuento ÷ 100). Por ejemplo, un producto de $ 50.000 con 20% de descuento al contado cuesta: 50.000 × 0,80 = $ 40.000."
+        }
+      }
     ]
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tus Cuentas</span></a>
+      <a class="brand" href="../../index.html">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
+      </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="../../index.html">Inicio</a>
-        <a href="../../index.html#calculadoras">Calculadoras</a>
+        <a href="../../index.html#calculadoras" aria-current="page">Calculadoras</a>
         <a href="../../guias/index.html">Guías</a>
         <a href="../../sobre.html">Sobre nosotros</a>
+        <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../index.html">Inicio</a> › <span>Porcentajes</span></nav>
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="../../index.html">Inicio</a> › <a href="../../index.html#calculadoras">Calculadoras</a> › <span>Porcentajes</span>
+      </nav>
     </div>
 
+    <!-- Calculadora -->
     <section class="section">
       <div class="container">
-        <h1>Calculadora de porcentajes</h1>
-        <p class="lead">Elegí el tipo de cálculo, completá los datos y obtené el resultado al instante.</p>
+        <h1>Calculadora de porcentajes y descuentos</h1>
+        <p class="lead">Elegí la operación que necesitás: calcular una parte, proporción de un total o variación porcentual entre dos valores.</p>
 
         <form class="calc" id="form-porcentaje" novalidate>
-          <div class="field">
-            <label for="modo">¿Qué querés calcular?</label>
+          <div class="field" style="margin-bottom:20px;">
+            <label for="modo">Tipo de cálculo matemático</label>
             <select id="modo">
-              <option value="de">¿Cuánto es X% de un número?</option>
-              <option value="que">¿Qué porcentaje es X de Y?</option>
-              <option value="variacion">Variación porcentual (de A a B)</option>
+              <option value="de" selected>1. ¿Cuánto es el X% de un número? (Descuentos y aumentos)</option>
+              <option value="que">2. ¿Qué porcentaje representa X respecto de Y? (Proporción)</option>
+              <option value="variacion">3. ¿Cuál es la variación porcentual entre dos cifras? (Inflación / Aumento)</option>
             </select>
           </div>
 
           <div class="calc-grid">
             <div id="grupo-de" class="grupo">
               <div class="field">
-                <label for="porcentaje">Porcentaje (%)</label>
-                <input id="porcentaje" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 20">
+                <label for="porcentaje">Porcentaje a aplicar (%)</label>
+                <input id="porcentaje" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 15">
               </div>
               <div class="field">
-                <label for="numero">Número</label>
-                <input id="numero" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 150">
+                <label for="numero">Importe o número base</label>
+                <input id="numero" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 150.000">
               </div>
             </div>
 
             <div id="grupo-que" class="grupo hidden">
               <div class="field">
-                <label for="parte">Parte</label>
-                <input id="parte" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 30">
+                <label for="parte">Parte o valor parcial (X)</label>
+                <input id="parte" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 25.000">
               </div>
               <div class="field">
-                <label for="total">Total</label>
-                <input id="total" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 150">
+                <label for="total">Total de referencia (Y)</label>
+                <input id="total" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 100.000">
               </div>
             </div>
 
             <div id="grupo-variacion" class="grupo hidden">
               <div class="field">
-                <label for="desde">Valor inicial (A)</label>
-                <input id="desde" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 100">
+                <label for="inicial">Valor original inicial (A)</label>
+                <input id="inicial" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 80.000">
               </div>
               <div class="field">
-                <label for="hasta">Valor final (B)</label>
-                <input id="hasta" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 125">
+                <label for="final">Valor nuevo final (B)</label>
+                <input id="final" type="number" inputmode="decimal" step="0.01" placeholder="Ej.: 100.000">
               </div>
             </div>
           </div>
 
           <div class="result-actions">
-            <button class="btn" type="submit">Calcular</button>
+            <button class="btn" type="submit">Calcular porcentaje</button>
             <button class="btn btn-secondary btn-small hidden" type="button" id="copiar">Copiar resultado</button>
           </div>
 
           <p class="error hidden" id="error" role="alert"></p>
 
           <div class="result hidden" id="resultado" aria-live="polite">
-            <p class="label" id="resultado-label">Resultado</p>
+            <p class="label">Resultado del cálculo</p>
             <p class="amount" id="resultado-monto">0</p>
             <div class="breakdown" id="desglose"></div>
           </div>
@@ -106,34 +138,121 @@
       </div>
     </section>
 
+    <!-- Contexto Editorial Completo -->
     <section class="section">
       <div class="container prose">
-        <h2>Fórmulas</h2>
-        <ul>
-          <li><strong>X% de Y:</strong> Y × X ÷ 100.</li>
-          <li><strong>Qué porcentaje es X de Y:</strong> X ÷ Y × 100.</li>
-          <li><strong>Variación de A a B:</strong> (B − A) ÷ A × 100.</li>
-        </ul>
-        <p class="note">Si el valor inicial es cero, la variación porcentual no está definida.</p>
+        <h2>Las tres fórmulas fundamentales de porcentaje</h2>
+        <p>Los porcentajes son una de las herramientas matemáticas más utilizadas en la vida cotidiana en Argentina: desde verificar el descuento en una compra al contado, hasta estimar el incremento paritario de un salario o la variación de precios en el supermercado.</p>
+
+        <h3>1. Calcular el X% de un número</h3>
+        <p>Se utiliza para averiguar cuánto dinero representa un porcentaje determinado. La fórmula matemática es:</p>
+        <p style="background:#f1f5f9; padding:8px 14px; border-radius:8px; font-weight:700;">Resultado = (Número Base × Porcentaje) ÷ 100</p>
+        <p><em>Ejemplo:</em> Si un televisor cuesta $ 400.000 y ofrecen un 15% de descuento por transferencia bancaria, el descuento en pesos es: (400.000 × 15) ÷ 100 = <strong>$ 60.000</strong>. El precio final a pagar será $ 340.000.</p>
+
+        <h3>2. ¿Qué porcentaje representa X de Y?</h3>
+        <p>Sirve para conocer la proporción de una parte dentro de un conjunto total:</p>
+        <p style="background:#f1f5f9; padding:8px 14px; border-radius:8px; font-weight:700;">Porcentaje (%) = (Parte ÷ Total) × 100</p>
+        <p><em>Ejemplo:</em> Si tus gastos fijos mensuales son de $ 300.000 y tus ingresos netos son de $ 750.000, la proporción que representan los gastos fijos sobre tu sueldo es: (300.000 ÷ 750.000) × 100 = <strong>40%</strong>.</p>
+
+        <h3>3. Variación porcentual (Inflación o Aumento de sueldo)</h3>
+        <p>Permite calcular con exactitud cuánto subió o bajó un valor respecto de su nivel anterior:</p>
+        <p style="background:#f1f5f9; padding:8px 14px; border-radius:8px; font-weight:700;">Variación (%) = [(Valor Final − Valor Inicial) ÷ Valor Inicial] × 100</p>
+        <p><em>Ejemplo:</em> Si el alquiler de un inmueble pasó de $ 200.000 a $ 270.000, la variación es: [(270.000 − 200.000) ÷ 200.000] × 100 = <strong>+35% de aumento</strong>.</p>
       </div>
     </section>
 
-    <section class="section">
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
       <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details><summary>¿Cómo calculo el 20% de un número?</summary><div class="faq-body">Multiplicá el número por 20 y dividí por 100. Por ejemplo, el 20% de 150 es 30.</div></details>
-          <details><summary>¿Cómo sé qué porcentaje representa una parte?</summary><div class="faq-body">Dividí la parte por el total y multiplicá por 100. 30 sobre 150 es 20%.</div></details>
-          <details><summary>¿Cómo interpreto una variación negativa?</summary><div class="faq-body">Indica una disminución. Por ejemplo, de 100 a 80 la variación es −20%.</div></details>
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes sobre porcentajes</h2>
+          <p class="section-lead">Consejos para cálculos comerciales y descuentos en cuotas.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Cómo calcular rápidamente un 10%, 20% o 50% mentalmente?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Para el <strong>10%</strong>, simplemente corré la coma un lugar hacia la izquierda (o quitá un cero). Para el <strong>20%</strong>, calculá el 10% y duplicalo. Para el <strong>50%</strong>, dividí el importe exactamente a la mitad.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Dos descuentos sucesivos del 20% equivalen al 40%?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              No. Los descuentos sucesivos no se suman linealmente. Si a un producto de $ 100 le aplicás un 20%, queda en $ 80. Si luego aplicás otro 20% sobre $ 80, el descuento adicional es de $ 16, quedando en $ 64. El descuento real total acumulado es del 36%, no del 40%.
+            </div>
+          </details>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Tus Cuentas</strong><br><span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span></div>
-      <nav class="footer-links" aria-label="Enlaces legales"><a href="../../guias/index.html">Guías</a><a href="../../sobre.html">Sobre nosotros</a><a href="../../contacto.html">Contacto</a><a href="../../privacidad.html">Privacidad</a></nav>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="../aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="../sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="../indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="../vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="../plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="../dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="../../guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="../../guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="../../guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="../../guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="../../guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="../../guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="../../sobre.html">Sobre el proyecto</a></li>
+            <li><a href="../../contacto.html">Contacto y soporte</a></li>
+            <li><a href="../../privacidad.html">Política de privacidad</a></li>
+            <li><a href="../../terminos.html">Términos y condiciones</a></li>
+            <li><a href="../../descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Herramientas matemáticas y simuladores para Argentina.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 

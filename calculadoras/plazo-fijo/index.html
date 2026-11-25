@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Calculadora de plazo fijo 2026 — Tus Cuentas</title>
-  <meta name="description" content="Calculá cuánto ganás con un plazo fijo: interés, monto final y tasa efectiva. Ingresá capital, TNA y días. Gratis y sin registro.">
-  <meta name="theme-color" content="#0b7a4b">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b7a4b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+  <title>Calculadora de plazo fijo en pesos 2026: TNA, TEA y rendimientos — Tus Cuentas</title>
+  <meta name="description" content="Calculá el rendimiento de tu plazo fijo en pesos: intereses ganados a 30 días, monto final y tasa efectiva con reinversión (TEA) en bancos argentinos. 100% privado.">
+  <meta name="theme-color" content="#059669">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23059669'/%3E%3Ctext x='32' y='45' font-family='Arial' font-size='36' font-weight='bold' fill='white' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://tuscuentas.com.ar/calculadoras/plazo-fijo/">
   <link rel="stylesheet" href="../../assets/styles.css">
   <script type="application/ld+json">
@@ -14,111 +14,313 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {"@type":"Question","name":"¿Cómo se calcula el interés de un plazo fijo?","acceptedAnswer":{"@type":"Answer","text":"Con interés simple: capital multiplicado por la TNA, por los días y dividido por 365."}},
-      {"@type":"Question","name":"¿Qué es la TNA?","acceptedAnswer":{"@type":"Answer","text":"La Tasa Nominal Anual es la tasa que informa el banco. Para un plazo de 30 días, el interés se calcula proporcionalmente a esos días."}},
-      {"@type":"Question","name":"¿Los intereses se reinvierten?","acceptedAnswer":{"@type":"Answer","text":"Solo si renovás el plazo fijo e incluís los intereses en el nuevo capital. Esta calculadora permite estimar varias renovaciones."}}
+      {
+        "@type": "Question",
+        "name": "¿Cómo se calculan los intereses de un plazo fijo en Argentina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Los intereses se calculan mediante la fórmula de interés simple: Capital invertido multiplicado por la Tasa Nominal Anual (TNA), multiplicado por la cantidad de días del plazo y dividido por 365 días del año."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuál es la diferencia entre TNA y TEA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La TNA (Tasa Nominal Anual) es la tasa de referencia sin reinversión de utilidades. La TEA (Tasa Efectiva Anual) refleja el rendimiento real acumulado si cada 30 días se renueva el capital junto con los intereses ganados (interés compuesto)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuál es el plazo mínimo para constituir un plazo fijo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Según las normativas del Banco Central de la República Argentina (BCRA), el plazo mínimo para un depósito a plazo fijo tradicional en pesos o dólares es de 30 días corridos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Los plazos fijos están asegurados en Argentina?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Los depósitos a plazo fijo en entidades financieras autorizadas por el BCRA cuentan con la garantía de SEDESA (Seguro de Depósitos S.A.), según lo dispuesto por la Ley 24.485, hasta el límite de cobertura reglamentario por titular y por banco."
+        }
+      }
     ]
   }
   </script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1989926070258685" crossorigin="anonymous"></script>
 </head>
 <body>
+  <!-- Header principal -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">T</span><span>Tus Cuentas</span></a>
+      <a class="brand" href="../../index.html">
+        <div class="brand-mark" aria-hidden="true">T</div>
+        <div class="brand-text">
+          <span class="brand-name">Tus Cuentas</span>
+          <span class="brand-tagline">Finanzas y trámites simples</span>
+        </div>
+      </a>
       <nav class="nav" aria-label="Navegación principal">
         <a href="../../index.html">Inicio</a>
-        <a href="../../index.html#calculadoras">Calculadoras</a>
+        <a href="../../index.html#calculadoras" aria-current="page">Calculadoras</a>
         <a href="../../guias/index.html">Guías</a>
         <a href="../../sobre.html">Sobre nosotros</a>
+        <a href="../../contacto.html">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <nav class="breadcrumbs" aria-label="Migas de pan"><a href="../../index.html">Inicio</a> › <span>Plazo fijo</span></nav>
+      <nav class="breadcrumbs" aria-label="Migas de pan">
+        <a href="../../index.html">Inicio</a> › <a href="../../index.html#calculadoras">Calculadoras</a> › <span>Plazo fijo</span>
+      </nav>
     </div>
 
+    <!-- Calculadora -->
     <section class="section">
       <div class="container">
-        <h1>Calculadora de plazo fijo</h1>
-        <p class="lead">Ingresá el capital, la tasa y el plazo para ver el interés y el monto final.</p>
+        <h1>Calculadora de plazo fijo en pesos (TNA y TEA)</h1>
+        <p class="lead">Ingresá el capital que querés depositar, la tasa informada por tu entidad bancaria y los días de colocación para estimar tu ganancia exacta.</p>
 
         <form class="calc" id="form-plazo" novalidate>
           <div class="calc-grid">
             <div class="field">
-              <label for="capital">Capital a invertir (ARS)</label>
+              <label for="capital">Capital a invertir en pesos (ARS)</label>
               <input id="capital" type="text" inputmode="decimal" data-money min="0" placeholder="Ej.: 1.000.000" autocomplete="off">
+              <span class="hint">Monto en pesos que vas a colocar a plazo.</span>
             </div>
 
             <div class="field">
-              <label for="tna">TNA (%)</label>
-              <input id="tna" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ej.: 45" autocomplete="off">
-              <span class="hint">Tasa Nominal Anual que informa el banco.</span>
+              <label for="tna">TNA ofrecida por el banco (%)</label>
+              <input id="tna" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ej.: 40" autocomplete="off">
+              <span class="hint">Tasa Nominal Anual informada en el home banking.</span>
             </div>
 
             <div class="field">
-              <label for="dias">Plazo (días)</label>
+              <label for="dias">Plazo de colocación (días)</label>
               <input id="dias" type="number" inputmode="numeric" min="1" max="730" step="1" value="30">
+              <span class="hint">Mínimo legal de 30 días corridos.</span>
             </div>
 
             <div class="field">
-              <label for="renovaciones">Cantidad de renovaciones</label>
+              <label for="renovaciones">Cantidad de renovaciones sucesivas</label>
               <input id="renovaciones" type="number" inputmode="numeric" min="1" max="120" step="1" value="1">
-              <span class="hint">1 = un solo plazo fijo. Más de 1 reinvierte capital e intereses.</span>
+              <span class="hint">1 = un solo plazo fijo. Mayor a 1 reinvierte intereses ganados (interés compuesto).</span>
             </div>
           </div>
 
           <div class="result-actions">
-            <button class="btn" type="submit">Calcular plazo fijo</button>
+            <button class="btn" type="submit">Calcular rendimiento</button>
             <button class="btn btn-secondary btn-small hidden" type="button" id="copiar">Copiar resultado</button>
           </div>
 
           <p class="error hidden" id="error" role="alert"></p>
 
           <div class="result hidden" id="resultado" aria-live="polite">
-            <p class="label">Monto final estimado</p>
+            <p class="label">Rendimiento estimado</p>
             <p class="amount" id="resultado-monto">$0</p>
             <div class="breakdown" id="desglose"></div>
+            <p class="hint" style="margin-top:14px;">Simulación teórica según interés simple o compuesto. Los bancos pueden variar sus tasas periódicamente.</p>
           </div>
         </form>
       </div>
     </section>
 
+    <!-- Contexto Editorial Completo -->
     <section class="section">
       <div class="container prose">
-        <h2>Cómo se calcula</h2>
-        <p><strong>Interés simple:</strong> capital × (TNA ÷ 100) × (días ÷ 365).</p>
-        <p><strong>Con renovaciones:</strong> el monto final se calcula como capital × (1 + tasa del período)<sup>renovaciones</sup>, reinvirtiendo los intereses.</p>
-        <p class="note">Es una estimación. Los bancos pueden aplicar redondeos, impuestos o condiciones particulares. Verificá siempre la tasa y las condiciones en la entidad.</p>
-      </div>
-    </section>
+        <h2>¿Cómo funciona el plazo fijo tradicional en pesos?</h2>
+        <p>El <strong>depósito a plazo fijo</strong> es el instrumento de ahorro bancario más tradicional de la República Argentina. Consiste en inmovilizar una suma determinada de dinero en una entidad financiera autorizada por el <strong>Banco Central de la República Argentina (BCRA)</strong> durante un período pactado de tiempo, a cambio de percibir una tasa de interés predeterminada.</p>
 
-    <section class="section">
-      <div class="container">
-        <h2>Preguntas frecuentes</h2>
-        <div class="faq">
-          <details><summary>¿Qué es la TNA?</summary><div class="faq-body">La Tasa Nominal Anual es la tasa que publica el banco. Para plazos menores a un año, el interés se calcula en proporción a los días.</div></details>
-          <details><summary>¿Conviene reinvertir?</summary><div class="faq-body">Reinvertir los intereses genera interés compuesto, pero depende de las tasas disponibles en cada renovación.</div></details>
-          <details><summary>¿Se descuentan impuestos?</summary><div class="faq-body">Esta calculadora no incluye impuestos ni retenciones. El resultado es el rendimiento bruto estimado.</div></details>
+        <h3>La fórmula matemática de liquidación</h3>
+        <p>Para un único período de colocación, los intereses devengados se calculan aplicando la fórmula de <strong>interés simple</strong> sobre base anual de 365 días:</p>
+        <p style="background:#f1f5f9; padding:12px 18px; border-radius:10px; font-weight:700; color:#0f172a;">
+          Intereses ganados = (Capital Inicial × TNA × Días de colocación) ÷ (365 × 100)
+        </p>
+        <p>Por ejemplo, si colocás $ 1.000.000 a 30 días con una TNA del 40%, el cálculo es: ($ 1.000.000 × 40 × 30) ÷ 36.500 = <strong>$ 32.876,71</strong> de intereses ganados en el mes.</p>
+
+        <h3>Diferencia entre TNA y TEA: El poder del interés compuesto</h3>
+        <ul>
+          <li><strong>TNA (Tasa Nominal Anual):</strong> Es la tasa contractual que informa el banco. Expresa el rendimiento proporcional si retirás los intereses al cabo de cada vencimiento sin reinvertirlos.</li>
+          <li><strong>TEA (Tasa Efectiva Anual):</strong> Representa la rentabilidad real obtenida si, al término de cada ciclo de 30 días, decidís renovar el plazo fijo reinvirtiendo tanto el capital original como los intereses devengados (capitalización mensual). La TEA es siempre superior a la TNA debido al efecto multiplicador del interés compuesto.</li>
+        </ul>
+
+        <h2>Tabla de rendimientos estimados a 30 días (Valores de referencia)</h2>
+        <p>A continuación se detallan simulaciones de intereses ganados en un plazo fijo a 30 días según diferentes niveles de capital e hipótesis de TNA:</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Capital invertido</th>
+              <th>Interés a 30 días (TNA 35%)</th>
+              <th>Interés a 30 días (TNA 40%)</th>
+              <th>Interés a 30 días (TNA 45%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>$ 200.000</td>
+              <td>$ 5.753,42</td>
+              <td>$ 6.575,34</td>
+              <td>$ 7.397,26</td>
+            </tr>
+            <tr>
+              <td>$ 500.000</td>
+              <td>$ 14.383,56</td>
+              <td>$ 16.438,36</td>
+              <td>$ 18.493,15</td>
+            </tr>
+            <tr>
+              <td>$ 1.000.000</td>
+              <td>$ 28.767,12</td>
+              <td>$ 32.876,71</td>
+              <td>$ 36.986,30</td>
+            </tr>
+            <tr>
+              <td>$ 2.000.000</td>
+              <td>$ 57.534,25</td>
+              <td>$ 65.753,42</td>
+              <td>$ 73.972,60</td>
+            </tr>
+            <tr>
+              <td>$ 5.000.000</td>
+              <td>$ 143.835,62</td>
+              <td>$ 164.383,56</td>
+              <td>$ 184.931,51</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Plazo Fijo Tradicional vs. Billeteras Virtuales vs. Plazo Fijo UVA</h2>
+        <p>Al momento de administrar tus ahorros en pesos, es útil comparar los instrumentos disponibles:</p>
+        <ul>
+          <li><strong>Plazo Fijo Tradicional:</strong> Ofrece una tasa fija asegurada desde el primer día, pero inmoviliza los fondos durante un mínimo obligatorio de 30 días corridos sin posibilidad de rescate anticipado.</li>
+          <li><strong>Cuentas remuneradas de billeteras virtuales (FCI Money Market):</strong> Brindan rendimientos diarios con disponibilidad inmediata (liquidez 24/7) para pagar servicios o transferir en cualquier momento, aunque su tasa suele ser inferior a la de un plazo fijo bancario tradicional.</li>
+          <li><strong>Plazo Fijo UVA:</strong> Ajusta el capital por el coeficiente CER (inflación) más una pequeña tasa real pactada, pero exige un plazo mínimo de inmovilización de fondos considerablemente mayor (habitualmente 180 días).</li>
+        </ul>
+
+        <div class="note">
+          <strong>Seguridad de los fondos:</strong> En Argentina, los depósitos en pesos en entidades bancarias supervisadas por el BCRA están protegidos por el régimen de garantía de <strong>SEDESA (Seguro de Depósitos S.A.)</strong> en los términos de la Ley N.º 24.485.
         </div>
       </div>
     </section>
 
+    <!-- Preguntas Frecuentes -->
+    <section class="section" style="background:#ffffff; border-top:1px solid #e2e8f0;">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Preguntas frecuentes sobre plazos fijos</h2>
+          <p class="section-lead">Aspectos operativos, acreditación e impuestos sobre depósitos.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Los intereses de un plazo fijo pagan impuestos en Argentina?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Para las personas humanas residentes en el país, los rendimientos obtenidos por depósitos a plazo fijo en moneda nacional (pesos) en entidades financieras reguladas por el BCRA se encuentran actualmente exentos del Impuesto a las Ganancias y del Impuesto sobre los Bienes Personales.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿A qué hora se acreditan los fondos al vencimiento?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              Al cumplirse el día 30 (o el plazo contratado), el capital junto con los intereses devengados se acreditan de forma automática en la caja de ahorro o cuenta corriente de origen en las primeras horas hábiles del día de vencimiento, habitualmente al inicio de las operaciones bancarias.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>¿Conviene plazo fijo a 30 días o a mayor plazo?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-content">
+              En contextos macroeconómicos variables o inflacionarios, la mayoría de los ahorristas opta por plazos fijos a 30 días con renovación sucesiva. Esto permite evaluar mensualmente las tasas que ofrece el mercado, aprovechar el interés compuesto mediante la reinversión y evitar dejar el dinero cautivo por plazos prolongados.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marco Normativo -->
     <section class="section">
       <div class="container prose">
-        <h2>Fuentes</h2>
-        <ul><li>Banco Central de la República Argentina — tasas y condiciones de plazo fijo.</li></ul>
-        <p class="hint">Última actualización: noviembre de 2026.</p>
+        <h2>Marco normativo de referencia</h2>
+        <ul>
+          <li><strong>Banco Central de la República Argentina (BCRA)</strong>: Texto ordenado de las normas sobre "Depósitos e Inversiones a Plazo".</li>
+          <li><strong>Ley N.º 24.485</strong> de Creación del Fondo de Garantía de los Depósitos (SEDESA).</li>
+        </ul>
       </div>
     </section>
   </main>
 
+  <!-- Footer Completo -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Tus Cuentas</strong><br><span>© <span data-year>2026</span> · Sitio informativo. No reemplaza asesoramiento profesional.</span></div>
-      <nav class="footer-links" aria-label="Enlaces legales"><a href="../../guias/index.html">Guías</a><a href="../../sobre.html">Sobre nosotros</a><a href="../../contacto.html">Contacto</a><a href="../../privacidad.html">Privacidad</a></nav>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" style="margin-bottom:12px;">
+            <div class="brand-mark" aria-hidden="true">T</div>
+            <div class="brand-text">
+              <span class="brand-name">Tus Cuentas</span>
+              <span class="brand-tagline">Argentina</span>
+            </div>
+          </a>
+          <p>Herramientas y simuladores financieros y laborales para el día a día en Argentina. Rápidas, independientes y 100% privadas.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Calculadoras</h4>
+          <ul>
+            <li><a href="../aguinaldo/index.html">Aguinaldo (SAC)</a></li>
+            <li><a href="../sueldo-neto/index.html">Sueldo neto en mano</a></li>
+            <li><a href="../indemnizacion/index.html">Indemnización laboral</a></li>
+            <li><a href="../vacaciones/index.html">Días de vacaciones</a></li>
+            <li><a href="../plazo-fijo/index.html">Plazo fijo en pesos</a></li>
+            <li><a href="../dolar/index.html">Conversor de dólar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guías Prácticas</h4>
+          <ul>
+            <li><a href="../../guias/aguinaldo-como-se-calcula/index.html">Cálculo de aguinaldo</a></li>
+            <li><a href="../../guias/recibo-de-sueldo/index.html">Entender recibo de sueldo</a></li>
+            <li><a href="../../guias/monotributo-como-inscribirse/index.html">Inscripción monotributo</a></li>
+            <li><a href="../../guias/indemnizacion-por-despido/index.html">Despido sin causa</a></li>
+            <li><a href="../../guias/jubilacion-tramite-anses/index.html">Trámite jubilatorio ANSES</a></li>
+            <li><a href="../../guias/index.html">Ver todas las guías</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Transparencia</h4>
+          <ul>
+            <li><a href="../../sobre.html">Sobre el proyecto</a></li>
+            <li><a href="../../contacto.html">Contacto y soporte</a></li>
+            <li><a href="../../privacidad.html">Política de privacidad</a></li>
+            <li><a href="../../terminos.html">Términos y condiciones</a></li>
+            <li><a href="../../descargo.html">Descargo de responsabilidad</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal-note">
+          © <span data-year>2026</span> Tus Cuentas (tuscuentas.com.ar). Estimaciones y simulaciones orientativas con base en la normativa argentina vigente.
+        </div>
+        <div style="font-weight:600; color:var(--primary-dark);">
+          Hecho con rigor en 🇦🇷 Argentina
+        </div>
+      </div>
     </div>
   </footer>
 
