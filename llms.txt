@@ -1,0 +1,42 @@
+# Tus Cuentas
+
+> Calculadoras financieras y laborales y guías prácticas para Argentina. Gratuitas, sin registro y 100% privadas (todos los cálculos corren en el navegador del usuario).
+
+Sitio oficial: https://tuscuentas.com.ar/
+
+## Calculadoras
+
+- [Calculadora de aguinaldo (SAC) 2026](https://tuscuentas.com.ar/calculadoras/aguinaldo/): Cuota de junio y diciembre, aguinaldo proporcional, jubilados y descuentos de ley.
+- [Calculadora de sueldo neto en mano](https://tuscuentas.com.ar/calculadoras/sueldo-neto/): Conversión de sueldo bruto a neto con aportes obligatorios del 17% (jubilación, obra social, PAMI) y sindicato.
+- [Calculadora de indemnización por despido](https://tuscuentas.com.ar/calculadoras/indemnizacion/): Simulación según Ley de Contrato de Trabajo 20.744 (antigüedad Art. 245, preaviso e integración del mes).
+- [Calculadora de vacaciones 2026](https://tuscuentas.com.ar/calculadoras/vacaciones/): Días corridos por antigüedad y pago con divisor 25 (plus vacacional).
+- [Calculadora de horas extras 50% y 100%](https://tuscuentas.com.ar/calculadoras/horas-extras/): Valor de hora normal y recargos en días hábiles, fines de semana y feriados.
+- [Estimador de jubilación ANSES](https://tuscuentas.com.ar/calculadoras/jubilacion/): Edad de retiro legal (60/65 años) y cálculo de años de aportes restantes.
+- [Calculadora de monotributo ARCA 2026](https://tuscuentas.com.ar/calculadoras/monotributo/): Categoría según facturación anual y valor de cuota mensual vigente.
+- [Calculadora de IVA Argentina](https://tuscuentas.com.ar/calculadoras/iva/): Sumar o discriminar alícuotas del 21%, 10,5% y 27%.
+- [Conversor de dólar hoy](https://tuscuentas.com.ar/calculadoras/dolar/): Cotizaciones del día en Argentina (Oficial, Blue, MEP, CCL y Tarjeta).
+- [Calculadora de plazo fijo en pesos](https://tuscuentas.com.ar/calculadoras/plazo-fijo/): Intereses a 30 días, TNA y TEA con renovaciones sucesivas.
+- [Calculadora de interés compuesto](https://tuscuentas.com.ar/calculadoras/interes-compuesto/): Proyección de ahorros e inversiones con aportes mensuales periódicos.
+- [Calculadora de cuota de préstamo](https://tuscuentas.com.ar/calculadoras/prestamo/): Simulador de créditos personales bajo Sistema Francés.
+- [Calculadora de porcentajes](https://tuscuentas.com.ar/calculadoras/porcentaje/): Aumentos, descuentos al contado y variaciones porcentuales.
+
+## Guías prácticas
+
+- [Biblioteca de guías prácticas](https://tuscuentas.com.ar/guias/): Índice general de guías de trámites, derechos laborales y finanzas personales.
+- [Cómo se calcula el aguinaldo 2026](https://tuscuentas.com.ar/guias/aguinaldo-como-se-calcula/): Fórmula legal, ejemplos reales, proporcional y fechas de pago.
+- [Cómo leer un recibo de sueldo](https://tuscuentas.com.ar/guias/recibo-de-sueldo/): Haberes remunerativos, aportes obligatorios y detección de errores.
+- [Cómo inscribirse en el monotributo ARCA](https://tuscuentas.com.ar/guias/monotributo-como-inscribirse/): CUIT, Clave Fiscal, obra social y facturación electrónica.
+- [Indemnización por despido sin justa causa](https://tuscuentas.com.ar/guias/indemnizacion-por-despido/): Rubros obligatorios de la liquidación final según la LCT.
+- [Vacaciones: cuántos días te corresponden](https://tuscuentas.com.ar/guias/vacaciones-cuantos-dias/): Escala por antigüedad y cálculo del plus vacacional.
+- [Horas extras al 50% y al 100%](https://tuscuentas.com.ar/guias/horas-extras/): Límites de jornada, recargos y descansos compensatorios.
+- [Trámite de jubilación en ANSES](https://tuscuentas.com.ar/guias/jubilacion-tramite-anses/): Requisitos, Mi ANSES, documentación y solicitud de turno.
+- [Plazo Fijo vs. Billeteras Virtuales](https://tuscuentas.com.ar/guias/plazo-fijo-vs-billeteras/): Comparativa de tasas, liquidez 24/7 y cobertura de depósitos.
+- [Cómo comprar Dólar MEP paso a paso](https://tuscuentas.com.ar/guias/dolar-mep-como-comprar/): Requisitos, bonos, plazo de parking y acreditación bancaria.
+
+## Institucional
+
+- [Sobre nosotros](https://tuscuentas.com.ar/sobre.html): Misión del proyecto y criterio editorial.
+- [Contacto](https://tuscuentas.com.ar/contacto.html): Canal de consultas y sugerencias.
+- [Política de privacidad](https://tuscuentas.com.ar/privacidad.html): Compromiso de cálculo local y uso de datos.
+- [Términos y condiciones](https://tuscuentas.com.ar/terminos.html): Condiciones de uso del sitio.
+- [Descargo de responsabilidad](https://tuscuentas.com.ar/descargo.html): Alcance informativo y orientativo de las herramientas.
