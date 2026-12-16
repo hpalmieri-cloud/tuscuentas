@@ -74,10 +74,6 @@
   </header>
 
   <main>
-    <!-- PUBLICADOR:START -->
-    <div class="pub-live-slot" data-pub-site="tuscuentas" data-pub-page="sub"></div>
-    <script src="https://publicador-total.pages.dev/embed.js" defer></script>
-    <!-- PUBLICADOR:END -->
 
     <div class="container">
       <nav class="breadcrumbs" aria-label="Migas de pan">
@@ -168,10 +164,67 @@
         <p style="background:#f1f5f9; padding:8px 14px; border-radius:8px; font-weight:700;">Porcentaje (%) = (Parte ÷ Total) × 100</p>
         <p><em>Ejemplo:</em> Si tus gastos fijos mensuales son de $ 300.000 y tus ingresos netos son de $ 750.000, la proporción que representan los gastos fijos sobre tu sueldo es: (300.000 ÷ 750.000) × 100 = <strong>40%</strong>.</p>
 
-        <h3>3. Variación porcentual (Inflación o Aumento de sueldo)</h3>
+        <h3>3. Variación porcentual (Inflación, Alquileres o Aumento de sueldo)</h3>
         <p>Permite calcular con exactitud cuánto subió o bajó un valor respecto de su nivel anterior:</p>
         <p style="background:#f1f5f9; padding:8px 14px; border-radius:8px; font-weight:700;">Variación (%) = [(Valor Final − Valor Inicial) ÷ Valor Inicial] × 100</p>
-        <p><em>Ejemplo:</em> Si el alquiler de un inmueble pasó de $ 200.000 a $ 270.000, la variación es: [(270.000 − 200.000) ÷ 200.000] × 100 = <strong>+35% de aumento</strong>.</p>
+        <p><em>Ejemplo:</em> Si el alquiler de un inmueble pasó de $ 300.000 a $ 390.000, la variación es: [(390.000 − 300.000) ÷ 300.000] × 100 = <strong>+30% de aumento</strong>.</p>
+
+        <h2>Situaciones prácticas en Argentina</h2>
+        <ul>
+          <li><strong>Comparar descuento en efectivo vs. cuotas sin interés:</strong> Si un comercio te ofrece 20% de descuento por transferencia sobre un producto de $ 200.000 (pagás $ 160.000 hoy) frente a 6 cuotas sin interés de $ 33.333, podés calcular cuánto representa ese ahorro frente a dejar los $ 160.000 rindiendo en una billetera virtual o plazo fijo.</li>
+          <li><strong>Por qué un aumento del 25% y una baja del 25% no vuelven al precio original:</strong> Si algo vale $ 100.000 y sube 25%, pasa a $ 125.000. Si después le aplican un descuento del 25% sobre esos $ 125.000, el descuento es de $ 31.250 y el precio final queda en <strong>$ 93.750</strong>, no en $ 100.000.</li>
+          <li><strong>Cómo revertir un recargo aplicado:</strong> Si a un importe le sumaron un 10% (quedó en $ 110.000) y querés saber cuál era el valor original antes del recargo, no restes el 10% directo: dividí por <code>1,10</code> ($ 110.000 ÷ 1,10 = $ 100.000).</li>
+          <li><strong>Sueldo contra inflación acumulada:</strong> Para saber si tu salario le ganó o perdió frente a los precios en un trimestre, calculá la variación porcentual de tu sueldo neto y comparala con la variación acumulada del IPC publicada por el INDEC.</li>
+        </ul>
+
+        <h2>Tabla rápida de descuentos sobre precios de referencia</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Precio de lista</th>
+              <th>Con 10% OFF</th>
+              <th>Con 15% OFF</th>
+              <th>Con 20% OFF</th>
+              <th>Con 30% OFF</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>$ 50.000</td>
+              <td>$ 45.000</td>
+              <td>$ 42.500</td>
+              <td>$ 40.000</td>
+              <td>$ 35.000</td>
+            </tr>
+            <tr>
+              <td>$ 100.000</td>
+              <td>$ 90.000</td>
+              <td>$ 85.000</td>
+              <td>$ 80.000</td>
+              <td>$ 70.000</td>
+            </tr>
+            <tr>
+              <td>$ 250.000</td>
+              <td>$ 225.000</td>
+              <td>$ 212.500</td>
+              <td>$ 200.000</td>
+              <td>$ 175.000</td>
+            </tr>
+            <tr>
+              <td>$ 500.000</td>
+              <td>$ 450.000</td>
+              <td>$ 425.000</td>
+              <td>$ 400.000</td>
+              <td>$ 350.000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h2>Fuentes de referencia estadística</h2>
+        <ul>
+          <li><a href="https://www.indec.gob.ar/" target="_blank" rel="noopener noreferrer">INDEC (Instituto Nacional de Estadística y Censos)</a> — series oficiales de variación porcentual de precios al consumidor (IPC) y salarios.</li>
+          <li><a href="https://www.bcra.gob.ar/" target="_blank" rel="noopener noreferrer">BCRA</a> — índice de contratos de locación y tasas de referencia.</li>
+        </ul>
       </div>
     </section>
 
@@ -215,7 +268,7 @@
           <li><a href="/calculadoras/plazo-fijo/">Calculadora de plazo fijo</a> — estimá intereses a 30 días, TNA y TEA con reinversión.</li>
           <li><a href="/calculadoras/prestamo/">Calculadora de cuota de préstamo</a> — simulá cuotas, capital e intereses bajo Sistema Francés.</li>
           <li><a href="/calculadoras/sueldo-neto/">Calculadora de sueldo neto en mano</a> — estimá tu salario de bolsillo luego de los aportes de ley.</li>
-        </ul>
+          <li><a href="/guias/actualizacion-alquileres-icl-ipc/">Guía: Aumento de alquiler por ICL o IPC</a> — fórmula y ejemplos paso a paso en pesos.</li>        </ul>
       </div>
     </section>
   </main>

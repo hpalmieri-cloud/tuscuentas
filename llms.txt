@@ -32,6 +32,12 @@ Sitio oficial: https://tuscuentas.com.ar/
 - [Trámite de jubilación en ANSES](https://tuscuentas.com.ar/guias/jubilacion-tramite-anses/): Requisitos, Mi ANSES, documentación y solicitud de turno.
 - [Plazo Fijo vs. Billeteras Virtuales](https://tuscuentas.com.ar/guias/plazo-fijo-vs-billeteras/): Comparativa de tasas, liquidez 24/7 y cobertura de depósitos.
 - [Cómo comprar Dólar MEP paso a paso](https://tuscuentas.com.ar/guias/dolar-mep-como-comprar/): Requisitos, bonos, plazo de parking y acreditación bancaria.
+- [Renuncia laboral: telegrama gratuito y liquidación](https://tuscuentas.com.ar/guias/renuncia-laboral-telegrama/): Cómo enviar el telegrama Ley 23.789, preaviso de 15 días y liquidación final.
+- [Período de prueba laboral en Argentina](https://tuscuentas.com.ar/guias/periodo-de-prueba-despido/): Duración según Ley 27.742, derechos desde el primer día y liquidación por despido.
+- [Licencias laborales pagas en Argentina](https://tuscuentas.com.ar/guias/licencias-laborales-pagas/): Matrimonio, nacimiento, fallecimiento, examen, maternidad y licencia por enfermedad.
+- [Devolución de percepciones en ARCA](https://tuscuentas.com.ar/guias/devolucion-percepciones-arca/): Requisitos, carga mensual y recupero del 30% por consumos en dólares.
+- [Monotributo vs. Responsable Inscripto](https://tuscuentas.com.ar/guias/monotributo-vs-responsable-inscripto/): Comparativa de impuestos, Factura C vs. A, IVA y exclusiones.
+- [Aumento de alquiler por ICL o IPC](https://tuscuentas.com.ar/guias/actualizacion-alquileres-icl-ipc/): Fórmula exacta con índices oficiales del BCRA e INDEC y ejemplos en pesos.
 
 ## Institucional
 
